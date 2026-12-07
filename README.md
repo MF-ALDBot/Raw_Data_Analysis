@@ -34,6 +34,7 @@ Raw_Data_Analysis/
 │   ├── precursor_dose_time_sweep.json   # Validation sweep: p₄ (Fig. 3b)
 │   ├── process_pressure_sweep.json      # Validation sweep: p₂ (Fig. 3c)
 │   └── plasma_purge_time_sweep.json     # Validation sweep: p₁₂ (Fig. 3d)
+├── ellipsometry_data/               # Raw FilmSense ellipsometry export of every run, named <run_id>.txt
 ├── RMSE_heldout_sets_4d.json        # Pooled held-out test sets for 4D RMSE comparison
 ├── RMSE_heldout_sets_12d.json       # Pooled held-out test sets for 12D RMSE comparison
 └── pyproject.toml                   # Python dependencies
@@ -109,6 +110,7 @@ Each campaign folder contains a YAML file with the full campaign metadata and on
 | `Initial_thickness` | Cumulative film thickness at experiment start (Å) |
 | `Number_of_ALD_cycles` | ALD cycles per experiment (fixed at 25) |
 | `campaign_id` | ID of the ALDBot run batch this experiment belongs to |
+| `run_start_time_utc` | Start time of the experiment (UTC), decoded from `run_id` |
 
 The first 9 of 25 cycles are discarded to remove inter-experiment effects; growth rate is averaged over the remaining 16 cycles.
 

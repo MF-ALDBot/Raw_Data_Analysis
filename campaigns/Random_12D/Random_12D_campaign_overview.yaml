@@ -194,6 +194,7 @@ configs:
   num_RMSE_trials: 1
 runs:
 - run_id: 0tdsxswya9xsk000rzse2rwr7c
+  run_start_time_utc: '2026-03-18T00:14:49.895196+00:00'
   ALD_prep_time: 3596
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -226,6 +227,7 @@ runs:
   from_recommendation_id: 0tdsxswy79xa1000zadbh273gg
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsy4bnb9y7k0002s6mm6vzk0
+  run_start_time_utc: '2026-03-18T00:25:59.334663+00:00'
   ALD_prep_time: 1154
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -258,6 +260,7 @@ runs:
   from_recommendation_id: 0tdsy4bn8hryz000aef1mxymc0
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsyb6a29rks00024vydr8bz8
+  run_start_time_utc: '2026-03-18T00:33:16.629413+00:00'
   ALD_prep_time: 649
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -290,6 +293,7 @@ runs:
   from_recommendation_id: 0tdsyb69zst7d000btg84590ym
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsybgj1dv55000t28jjtz7n8
+  run_start_time_utc: '2026-03-18T00:33:37.127782+00:00'
   ALD_prep_time: 1770
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -322,6 +326,7 @@ runs:
   from_recommendation_id: 0tdsybghy5vnv000e30rnk74j8
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsyj8jw5xj70004rnkz5fcy8
+  run_start_time_utc: '2026-03-18T00:40:49.180102+00:00'
   ALD_prep_time: 238
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -354,6 +359,7 @@ runs:
   from_recommendation_id: 0tdsyj8js9yj700006b14yf520
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsywtt2nryn000ys92bzd2pg
+  run_start_time_utc: '2026-03-18T00:52:05.630156+00:00'
   ALD_prep_time: 3358
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -386,6 +392,7 @@ runs:
   from_recommendation_id: 0tdsywtt0hr5d0003e8fyj4psm
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsz63zdhxak00040zxpr00q4
+  run_start_time_utc: '2026-03-18T01:01:59.964030+00:00'
   ALD_prep_time: 2160
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -418,6 +425,7 @@ runs:
   from_recommendation_id: 0tdsz63zasyn3000batcgs2dvw
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdsze5hx1rpz000gb6cd15drw
+  run_start_time_utc: '2026-03-18T01:10:35.119163+00:00'
   ALD_prep_time: 3678
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -450,6 +458,7 @@ runs:
   from_recommendation_id: 0tdsze5hsswhf000jhj3pktthw
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdszs153hsk1000p3scxdjqr4
+  run_start_time_utc: '2026-03-18T01:22:10.319385+00:00'
   ALD_prep_time: 3358
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -482,6 +491,7 @@ runs:
   from_recommendation_id: 0tdszs150ny230002tfqvtdkng
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdt01d6qhrbx000r90v6my48m
+  run_start_time_utc: '2026-03-18T01:31:06.420910+00:00'
   ALD_prep_time: 1664
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -514,6 +524,7 @@ runs:
   from_recommendation_id: 0tdt01d6m1yb7000ev8hwrm9m8
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdt0cwf2hsfd000gh7hzcga4g
+  run_start_time_utc: '2026-03-18T01:43:20.942428+00:00'
   ALD_prep_time: 3099
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -546,6 +557,7 @@ runs:
   from_recommendation_id: 0tdt0cwezszmh000tzjsh90jf4
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdt0pny7dx39000vjjh5q16hg
+  run_start_time_utc: '2026-03-18T01:53:47.889560+00:00'
   ALD_prep_time: 808
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -578,6 +590,7 @@ runs:
   from_recommendation_id: 0tdt0pny0hyrn000b62a43bds0
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdt0vt871yz1000xnz59v3494
+  run_start_time_utc: '2026-03-18T01:59:16.513885+00:00'
   ALD_prep_time: 2528
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -610,6 +623,7 @@ runs:
   from_recommendation_id: 0tdt0vt81ntt9000fzdzjbrytr
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdt0w46e5xmn000y05h6bhm00
+  run_start_time_utc: '2026-03-18T01:59:36.402760+00:00'
   ALD_prep_time: 587
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -642,6 +656,7 @@ runs:
   from_recommendation_id: 0tdt0w465srv7000v6xdmazpsw
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0tdt12zsjsyyh000vzjjm3n64w
+  run_start_time_utc: '2026-03-18T02:06:55.599333+00:00'
   ALD_prep_time: 2104
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -674,6 +689,7 @@ runs:
   from_recommendation_id: 0tdt12zsenz4b000pc8xrj2b5m
   campaign_id: 0tdsxswy51t3x000g5286egb3g
 - run_id: 0t5t37dkehr2v000xp6zpmahmr
+  run_start_time_utc: '2025-09-04T22:59:39.215823+00:00'
   ALD_prep_time: 964
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -706,6 +722,7 @@ runs:
   from_recommendation_id: 0t5t37dj0htnf000rfhyr549fr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t3g899xzj7000ehgpjshxr4
+  run_start_time_utc: '2025-09-04T23:09:04.582018+00:00'
   ALD_prep_time: 1385
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -738,6 +755,7 @@ runs:
   from_recommendation_id: 0t5t3g88mxvmx000n6pkteg0wc
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t3t9d3nwt1000kszw28th3g
+  run_start_time_utc: '2025-09-04T23:19:46.819727+00:00'
   ALD_prep_time: 825
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -770,6 +788,7 @@ runs:
   from_recommendation_id: 0t5t3t9c19x1n00085fjcpsq2c
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t413gf1zcx000zwvecgvtdm
+  run_start_time_utc: '2025-09-04T23:27:03.029523+00:00'
   ALD_prep_time: 2599
   ALD_purge_flow_rate: 3
   ALD_purge_plasma_flow_rate: 0
@@ -802,6 +821,7 @@ runs:
   from_recommendation_id: 0t5t413frhtnd000y397vt7kpr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t48a67nvm7000x9by6hd684
+  run_start_time_utc: '2025-09-04T23:34:44.390003+00:00'
   ALD_prep_time: 1731
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -834,6 +854,7 @@ runs:
   from_recommendation_id: 0t5t48a5g5yxq0000jxs9ne4ar
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t4fp9ndvtq0000v126rpe40
+  run_start_time_utc: '2025-09-04T23:42:36.604365+00:00'
   ALD_prep_time: 995
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -866,6 +887,7 @@ runs:
   from_recommendation_id: 0t5t4fp90nxck0000kr7603wb4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t4rkdjxstx000a7v0fedt2r
+  run_start_time_utc: '2025-09-04T23:52:06.849421+00:00'
   ALD_prep_time: 725
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -898,6 +920,7 @@ runs:
   from_recommendation_id: 0t5t4rkcwxwf1000xgbsb1ercg
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t50dcqdtfq0007e6k48kbr0
+  run_start_time_utc: '2025-09-05T00:00:26.795730+00:00'
   ALD_prep_time: 1080
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -930,6 +953,7 @@ runs:
   from_recommendation_id: 0t5t50dc39v5z0003kj10hm1br
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t59g2ahz8z000g43xvh3qhw
+  run_start_time_utc: '2025-09-05T00:10:08.145730+00:00'
   ALD_prep_time: 258
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -962,6 +986,7 @@ runs:
   from_recommendation_id: 0t5t59g1nhy7v000vmnw1cyzdw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t5kt0y1zk3000c42eyb23yg
+  run_start_time_utc: '2025-09-05T00:21:08.058825+00:00'
   ALD_prep_time: 3391
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -994,6 +1019,7 @@ runs:
   from_recommendation_id: 0t5t5kt07sr6x00007k5144gbc
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t5tpca9wj70001wm9vxjrp8
+  run_start_time_utc: '2025-09-05T00:28:28.770159+00:00'
   ALD_prep_time: 3736
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -1026,6 +1052,7 @@ runs:
   from_recommendation_id: 0t5t5tpbp1xw5000feyrevnsa0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t677gfxw7z000fha1ebtn1w
+  run_start_time_utc: '2025-09-05T00:41:51.031136+00:00'
   ALD_prep_time: 3317
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -1058,6 +1085,7 @@ runs:
   from_recommendation_id: 0t5t677fsdrrx000cqys4h3fq8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t6h1awsw53000vvm0zqef90
+  run_start_time_utc: '2025-09-05T00:52:18.681279+00:00'
   ALD_prep_time: 348
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -1090,6 +1118,7 @@ runs:
   from_recommendation_id: 0t5t6h1a8stx900037rxwe9f2g
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t6tm08hz59000ahafznjzcc
+  run_start_time_utc: '2025-09-05T01:02:32.016820+00:00'
   ALD_prep_time: 3870
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -1122,6 +1151,7 @@ runs:
   from_recommendation_id: 0t5t6tkzm5v6k000keq3n09134
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t764rr9xpb000maavsc258c
+  run_start_time_utc: '2025-09-05T01:14:49.547537+00:00'
   ALD_prep_time: 2751
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -1154,6 +1184,7 @@ runs:
   from_recommendation_id: 0t5t764r3dwps000mxt7vxdgcw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t7hjt5ns65000ry3mbnrg0g
+  run_start_time_utc: '2025-09-05T01:27:01.636023+00:00'
   ALD_prep_time: 2999
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -1186,6 +1217,7 @@ runs:
   from_recommendation_id: 0t5t7hjs5hsdn00060n4c69r08
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t7sdjsnxak000bm62m9zwj4
+  run_start_time_utc: '2025-09-05T01:35:23.175211+00:00'
   ALD_prep_time: 2442
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1218,6 +1250,7 @@ runs:
   from_recommendation_id: 0t5t7sdj5dvg50008mcyv3m908
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t847n6xxvz000cc8n27hnjc
+  run_start_time_utc: '2025-09-05T01:46:55.326107+00:00'
   ALD_prep_time: 886
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -1250,6 +1283,7 @@ runs:
   from_recommendation_id: 0t5t847m9nwwv000xn59r4tg7c
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t8c2p5hzw7000zhh38xj2hm
+  run_start_time_utc: '2025-09-05T01:55:17.385983+00:00'
   ALD_prep_time: 3845
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -1282,6 +1316,7 @@ runs:
   from_recommendation_id: 0t5t8c2nenz4h0004mmzpga5s4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t8mrh6hxy9000nqzr5kwtp4
+  run_start_time_utc: '2025-09-05T02:04:33.075377+00:00'
   ALD_prep_time: 3665
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -1314,6 +1349,7 @@ runs:
   from_recommendation_id: 0t5t8mrfhhwb9000g4rcywqj18
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t913wjnttv000xb5wxrm7sm
+  run_start_time_utc: '2025-09-05T02:17:43.786463+00:00'
   ALD_prep_time: 1482
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -1346,6 +1382,7 @@ runs:
   from_recommendation_id: 0t5t913vz1yvq000k3rpe6r2pg
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t9b4spst050009834nmq11r
+  run_start_time_utc: '2025-09-05T02:28:25.606995+00:00'
   ALD_prep_time: 338
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -1378,6 +1415,7 @@ runs:
   from_recommendation_id: 0t5t9b4s0nv730006z5r27f7c8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t9jcgkhsqh0004aktjs3k2r
+  run_start_time_utc: '2025-09-05T02:36:09.038139+00:00'
   ALD_prep_time: 2315
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -1410,6 +1448,7 @@ runs:
   from_recommendation_id: 0t5t9jcfx5zc3000dfr5y4k8r8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5t9snr6sx6z000b6zqfbgppr
+  run_start_time_utc: '2025-09-05T02:43:55.513343+00:00'
   ALD_prep_time: 1604
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -1442,6 +1481,7 @@ runs:
   from_recommendation_id: 0t5t9snqe9rz10003hyny3vkxr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5ta066bhrjd0009n2d85k58m
+  run_start_time_utc: '2025-09-05T02:50:52.397478+00:00'
   ALD_prep_time: 434
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -1474,6 +1514,7 @@ runs:
   from_recommendation_id: 0t5ta065qdrxn0001myzecdyvw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5taa2g7svnd00009wgf93f4g
+  run_start_time_utc: '2025-09-05T03:01:25.015249+00:00'
   ALD_prep_time: 2928
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -1506,6 +1547,7 @@ runs:
   from_recommendation_id: 0t5taa2fg5x6n000b2ywvh8c9g
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tahtzdxx0h0007z3rxzsq98
+  run_start_time_utc: '2025-09-05T03:09:41.964753+00:00'
   ALD_prep_time: 1103
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -1538,6 +1580,7 @@ runs:
   from_recommendation_id: 0t5tahtyqnrmk0004ntsq7x6n0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tatpp3xtrf0004zwk3agsdw
+  run_start_time_utc: '2025-09-05T03:19:09.382653+00:00'
   ALD_prep_time: 1269
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -1570,6 +1613,7 @@ runs:
   from_recommendation_id: 0t5tatpnesxws000sq9rdm0brw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tb3aqynw110008k0nfgfj08
+  run_start_time_utc: '2025-09-05T03:28:21.497437+00:00'
   ALD_prep_time: 376
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1602,6 +1646,7 @@ runs:
   from_recommendation_id: 0t5tb3aq9hsrv00017tt405bh4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tbb070szy5000gweq5sxj5w
+  run_start_time_utc: '2025-09-05T03:36:32.439207+00:00'
   ALD_prep_time: 212
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -1634,6 +1679,7 @@ runs:
   from_recommendation_id: 0t5tbb0649ty5000fsba0ey9x0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tbj7f6xs3q0007ja4zjget0
+  run_start_time_utc: '2025-09-05T03:44:14.950962+00:00'
   ALD_prep_time: 739
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -1666,6 +1712,7 @@ runs:
   from_recommendation_id: 0t5tbj7egxywh000qxkkykb4ym
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tbtyvzss7v000tx7bhdzxa4
+  run_start_time_utc: '2025-09-05T03:53:33.749550+00:00'
   ALD_prep_time: 1366
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -1698,6 +1745,7 @@ runs:
   from_recommendation_id: 0t5tbtyvaszs100007phxzcrv4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tc5jbsnr03000n7dqvv1yx8
+  run_start_time_utc: '2025-09-05T04:04:52.737549+00:00'
   ALD_prep_time: 283
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -1730,6 +1778,7 @@ runs:
   from_recommendation_id: 0t5tc5jb0dzfk0001bg4fpykh8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tceqmk5rmn0009413ver8v8
+  run_start_time_utc: '2025-09-05T04:14:39.287373+00:00'
   ALD_prep_time: 1151
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -1762,6 +1811,7 @@ runs:
   from_recommendation_id: 0t5tceqkn5vd7000m9hgq1peh4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tcnztcnxtd000kh4847qeyg
+  run_start_time_utc: '2025-09-05T04:22:23.649836+00:00'
   ALD_prep_time: 1779
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -1794,6 +1844,7 @@ runs:
   from_recommendation_id: 0t5tcnzss1yg10008n45v10e9c
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tcza349zyx0007193tyts50
+  run_start_time_utc: '2025-09-05T04:32:20.196044+00:00'
   ALD_prep_time: 974
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -1826,6 +1877,7 @@ runs:
   from_recommendation_id: 0t5tcza2ehrvf0007egxyfyf4m
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tdac3t5vmk000nrwtyg11c0
+  run_start_time_utc: '2025-09-05T04:44:08.238636+00:00'
   ALD_prep_time: 2924
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -1858,6 +1910,7 @@ runs:
   from_recommendation_id: 0t5tdac31hrjx0006sssf1hecc
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tdknk6srsf0009xye1m0zk0
+  run_start_time_utc: '2025-09-05T04:54:03.200708+00:00'
   ALD_prep_time: 3137
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -1890,6 +1943,7 @@ runs:
   from_recommendation_id: 0t5tdknjhsvz1000d4a0kv34nc
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tdxqz4ssn3000eck0n9rw5m
+  run_start_time_utc: '2025-09-05T05:04:47.946828+00:00'
   ALD_prep_time: 940
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -1922,6 +1976,7 @@ runs:
   from_recommendation_id: 0t5tdxqyenvak0005xg26df7qm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5te58gg5txd000h8phv1prbw
+  run_start_time_utc: '2025-09-05T05:12:49.031583+00:00'
   ALD_prep_time: 3282
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -1954,6 +2009,7 @@ runs:
   from_recommendation_id: 0t5te58fv1ykn0007qww9n2378
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tek0byhxjs0003fnngjkzrg
+  run_start_time_utc: '2025-09-05T05:27:28.747241+00:00'
   ALD_prep_time: 2942
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -1986,6 +2042,7 @@ runs:
   from_recommendation_id: 0t5tek0b65zen000sfp3gyyb4m
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tevmexhv4k0001wp5crt5tm
+  run_start_time_utc: '2025-09-05T05:36:40.932713+00:00'
   ALD_prep_time: 3027
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2018,6 +2075,7 @@ runs:
   from_recommendation_id: 0t5tevme6hwcd0004cmprs93tm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tf7sr4hve5000tfr098q2n0
+  run_start_time_utc: '2025-09-05T05:49:39.508894+00:00'
   ALD_prep_time: 3358
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -2050,6 +2108,7 @@ runs:
   from_recommendation_id: 0t5tf7sqfxsvx000ttcz857cg4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tfgmz8sx1q000b64nm48008
+  run_start_time_utc: '2025-09-05T05:59:05.954744+00:00'
   ALD_prep_time: 824
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -2082,6 +2141,7 @@ runs:
   from_recommendation_id: 0t5tfgmym1wnb000s8pytq6mwm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tftxt41xw3000d7dd23pzyw
+  run_start_time_utc: '2025-09-05T06:10:03.632992+00:00'
   ALD_prep_time: 3998
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -2114,6 +2174,7 @@ runs:
   from_recommendation_id: 0t5tftxsf9xx3000pvfe6zpx94
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tg3d1n1s8z000hdn3h2fypr
+  run_start_time_utc: '2025-09-05T06:19:06.103555+00:00'
   ALD_prep_time: 3495
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -2146,6 +2207,7 @@ runs:
   from_recommendation_id: 0t5tg3d0z5ych000xbvgsanpyw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tgand6dwqh000sj89cyvaj4
+  run_start_time_utc: '2025-09-05T06:26:50.825096+00:00'
   ALD_prep_time: 440
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -2178,6 +2240,7 @@ runs:
   from_recommendation_id: 0t5tganccns1h000dzn46e82e8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tgp7eqnvz1000k3xm09ape0
+  run_start_time_utc: '2025-09-05T06:39:10.921264+00:00'
   ALD_prep_time: 1789
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -2210,6 +2273,7 @@ runs:
   from_recommendation_id: 0t5tgp7e2hv590000qqjwxa648
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5th3776dr0n00009xd9yvqtm
+  run_start_time_utc: '2025-09-05T06:53:02.449952+00:00'
   ALD_prep_time: 3271
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -2242,6 +2306,7 @@ runs:
   from_recommendation_id: 0t5th376exs0z000enmkx10py0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5thfracxt07000abq35xerjm
+  run_start_time_utc: '2025-09-05T07:06:24.650208+00:00'
   ALD_prep_time: 1089
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -2274,6 +2339,7 @@ runs:
   from_recommendation_id: 0t5thfr9qsxw9000p6228qxy8r
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5thsgqsstkk0004xqf7zgy70
+  run_start_time_utc: '2025-09-05T07:16:49.487873+00:00'
   ALD_prep_time: 1901
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -2306,6 +2372,7 @@ runs:
   from_recommendation_id: 0t5thsgq0sy4x000jpc761pv3w
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tj3hp8hr13000b8tfcpabgr
+  run_start_time_utc: '2025-09-05T07:27:31.391603+00:00'
   ALD_prep_time: 518
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -2338,6 +2405,7 @@ runs:
   from_recommendation_id: 0t5tj3hnjnw7n00044ysar2fw4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tjbp4y5rwz000yre7s9gpvm
+  run_start_time_utc: '2025-09-05T07:36:12.308866+00:00'
   ALD_prep_time: 1599
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -2370,6 +2438,7 @@ runs:
   from_recommendation_id: 0t5tjbp499z1b000mw8xgdqas8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tjkevd9ycf00041h75dfj9m
+  run_start_time_utc: '2025-09-05T07:44:29.713574+00:00'
   ALD_prep_time: 2367
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -2402,6 +2471,7 @@ runs:
   from_recommendation_id: 0t5tjketcswgv0007qy0kef7ym
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tk0axbxzhz000brkjwctw0w
+  run_start_time_utc: '2025-09-05T07:58:13.835924+00:00'
   ALD_prep_time: 3609
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -2434,6 +2504,7 @@ runs:
   from_recommendation_id: 0t5tk0awpdvt700090fpyce9mm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tk941vsy1n0009kne0a0yx8
+  run_start_time_utc: '2025-09-05T08:07:36.116884+00:00'
   ALD_prep_time: 2388
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2466,6 +2537,7 @@ runs:
   from_recommendation_id: 0t5tk9416st930009xbk3yrdy0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tkhxyfhr1d000fav7nabd0w
+  run_start_time_utc: '2025-09-05T08:16:59.905275+00:00'
   ALD_prep_time: 3095
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2498,6 +2570,7 @@ runs:
   from_recommendation_id: 0t5tkhxxt1s2f0003n3z087b9c
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tksa2m9w2b000be1kfdyhq8
+  run_start_time_utc: '2025-09-05T08:24:52.164675+00:00'
   ALD_prep_time: 2918
   ALD_purge_flow_rate: 3
   ALD_purge_plasma_flow_rate: 0
@@ -2530,6 +2603,7 @@ runs:
   from_recommendation_id: 0t5tksa20nya5000v0ecz0s91m
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tm1zam5ty1000e29k8fpd08
+  run_start_time_utc: '2025-09-05T08:34:06.664396+00:00'
   ALD_prep_time: 626
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -2562,6 +2636,7 @@ runs:
   from_recommendation_id: 0t5tm1z9ynw3n000hs3smampwm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tmb863xvs5000exbjnjg548
+  run_start_time_utc: '2025-09-05T08:44:00.382684+00:00'
   ALD_prep_time: 1972
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -2594,6 +2669,7 @@ runs:
   from_recommendation_id: 0t5tmb85f9sd10006bqwb7gm50
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tmpafkxt9100093gqrngccc
+  run_start_time_utc: '2025-09-05T08:55:48.976388+00:00'
   ALD_prep_time: 756
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -2626,6 +2702,7 @@ runs:
   from_recommendation_id: 0t5tmpaeyxv7z000926kx9mgym
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tmyjhjxrxh000c84685sb7m
+  run_start_time_utc: '2025-09-05T09:04:37.099393+00:00'
   ALD_prep_time: 2054
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -2658,6 +2735,7 @@ runs:
   from_recommendation_id: 0t5tmyjgydskh00044erqk75nw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tn8n6cxs47000v26pyr8a1r
+  run_start_time_utc: '2025-09-05T09:15:22.400181+00:00'
   ALD_prep_time: 1025
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -2690,6 +2768,7 @@ runs:
   from_recommendation_id: 0t5tn8n5qdxxf0002yzqhf5a3m
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tnfdsx9tgd000b9ws2y9f24
+  run_start_time_utc: '2025-09-05T09:22:35.619705+00:00'
   ALD_prep_time: 3303
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -2722,6 +2801,7 @@ runs:
   from_recommendation_id: 0t5tnfds6nzmb000vgfcrv5s6r
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tnvcq8xwzd000gabv7y9jym
+  run_start_time_utc: '2025-09-05T09:35:21.454986+00:00'
   ALD_prep_time: 1081
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -2754,6 +2834,7 @@ runs:
   from_recommendation_id: 0t5tnvcpjxwgs000q2mbgqxpx0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tp1j8v5r910000e3q0n7evc
+  run_start_time_utc: '2025-09-05T09:41:56.552987+00:00'
   ALD_prep_time: 2798
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -2786,6 +2867,7 @@ runs:
   from_recommendation_id: 0t5tp1j7t5x410008sg7yq1vyr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tpah5astg1000mb7kz0hgfc
+  run_start_time_utc: '2025-09-05T09:51:30.333572+00:00'
   ALD_prep_time: 435
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -2818,6 +2900,7 @@ runs:
   from_recommendation_id: 0t5tpah4pnyv90006ca2hpj544
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tpjsep9v15000amsr620whw
+  run_start_time_utc: '2025-09-05T10:00:18.918550+00:00'
   ALD_prep_time: 103
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -2850,6 +2933,7 @@ runs:
   from_recommendation_id: 0t5tpjsdzhvrf000na9sj2vmrw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tpstzzsspx000v0b50a4hp4
+  run_start_time_utc: '2025-09-05T10:07:49.999564+00:00'
   ALD_prep_time: 3248
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -2882,6 +2966,7 @@ runs:
   from_recommendation_id: 0t5tpstyksx49000nk0te68vx0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tq3sfyhywh000rh4b3hprmr
+  run_start_time_utc: '2025-09-05T10:18:26.997281+00:00'
   ALD_prep_time: 2118
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -2914,6 +2999,7 @@ runs:
   from_recommendation_id: 0t5tq3sexhsfd0007ez37ejsh0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tqc20fdyyx0009wv8j467yg
+  run_start_time_utc: '2025-09-05T10:27:16.030242+00:00'
   ALD_prep_time: 1716
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -2946,6 +3032,7 @@ runs:
   from_recommendation_id: 0t5tqc1zshx83000yxk56bc1y4
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tqjrvphxa9000yjss4182pw
+  run_start_time_utc: '2025-09-05T10:34:25.731608+00:00'
   ALD_prep_time: 467
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -2978,6 +3065,7 @@ runs:
   from_recommendation_id: 0t5tqjrtz9waz000r5cevftsjw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tqtb07sthn000tppd80cn2m
+  run_start_time_utc: '2025-09-05T10:42:30.015214+00:00'
   ALD_prep_time: 1171
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -3010,6 +3098,7 @@ runs:
   from_recommendation_id: 0t5tqtazhdzhz00091dnmkchyg
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tr3g4p5z0h00096nxg9q7qc
+  run_start_time_utc: '2025-09-05T10:52:16.293427+00:00'
   ALD_prep_time: 1511
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -3042,6 +3131,7 @@ runs:
   from_recommendation_id: 0t5tr3g3znr07000cf77j81n4w
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5trckwk1r1k0003de7864c04
+  run_start_time_utc: '2025-09-05T11:01:59.787111+00:00'
   ALD_prep_time: 2117
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -3074,6 +3164,7 @@ runs:
   from_recommendation_id: 0t5trckvzhsff0001ay05kjbg0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5trpa089yn70002z9ps931ew
+  run_start_time_utc: '2025-09-05T11:12:20.016317+00:00'
   ALD_prep_time: 2517
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -3106,6 +3197,7 @@ runs:
   from_recommendation_id: 0t5trp9zfsxcf0002t4zeeff7c
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5ts11h4htyh0009e0d8bkhxr
+  run_start_time_utc: '2025-09-05T11:23:47.071379+00:00'
   ALD_prep_time: 363
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -3138,6 +3230,7 @@ runs:
   from_recommendation_id: 0t5ts11g99xnk0001yx3zxk114
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tsb0vw1t6k000mmpp8w9ww0
+  run_start_time_utc: '2025-09-05T11:34:25.742255+00:00'
   ALD_prep_time: 841
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -3170,6 +3263,7 @@ runs:
   from_recommendation_id: 0t5tsb0v4xxe5000bpj29rym6r
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tshw579z3s000f8qwh5bad8
+  run_start_time_utc: '2025-09-05T11:41:44.326877+00:00'
   ALD_prep_time: 397
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -3202,6 +3296,7 @@ runs:
   from_recommendation_id: 0t5tshw4f5y650003wfrw6cs60
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tsj68gxr9v000s4yrvpa61c
+  run_start_time_utc: '2025-09-05T11:42:04.532968+00:00'
   ALD_prep_time: 1597
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -3234,6 +3329,7 @@ runs:
   from_recommendation_id: 0t5tsj67txr0k0002tezxbswpg
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tssqyp1zwh0007rt6gy41qg
+  run_start_time_utc: '2025-09-05T11:50:07.918210+00:00'
   ALD_prep_time: 2428
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -3266,6 +3362,7 @@ runs:
   from_recommendation_id: 0t5tssqy1xvb50005gb3sa9c1g
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tt5bmn1ym9000qkewn6re64
+  run_start_time_utc: '2025-09-05T12:02:31.291218+00:00'
   ALD_prep_time: 3163
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -3298,6 +3395,7 @@ runs:
   from_recommendation_id: 0t5tt5bkqntan0003a73cmxqvm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5ttft885vh300039k795xjjm
+  run_start_time_utc: '2025-09-05T12:13:40.515977+00:00'
   ALD_prep_time: 1877
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -3330,6 +3428,7 @@ runs:
   from_recommendation_id: 0t5ttft7kdv5q000ah10p66ybr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5ttn7mw1rp1000rssn7vnbzw
+  run_start_time_utc: '2025-09-05T12:19:27.304708+00:00'
   ALD_prep_time: 1196
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3362,6 +3461,7 @@ runs:
   from_recommendation_id: 0t5ttn7m4xvjq000txr8hszekg
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5ttyfr5st69000d98v112rpg
+  run_start_time_utc: '2025-09-05T12:29:19.511297+00:00'
   ALD_prep_time: 931
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -3394,6 +3494,7 @@ runs:
   from_recommendation_id: 0t5ttyfqfnxqq000j5fv8bmqtw
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tv5kz11zhx000cxzrkcx62r
+  run_start_time_utc: '2025-09-05T12:36:55.939684+00:00'
   ALD_prep_time: 2878
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -3426,6 +3527,7 @@ runs:
   from_recommendation_id: 0t5tv5kyddtn900077zfn0gasc
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tveq4dssnk0001m5gechwv8
+  run_start_time_utc: '2025-09-05T12:46:38.276906+00:00'
   ALD_prep_time: 1120
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -3458,6 +3560,7 @@ runs:
   from_recommendation_id: 0t5tveq3sdr9q000fyw8xa8fcr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tvqa2v1zax0000j0b5seps4
+  run_start_time_utc: '2025-09-05T12:55:48.177958+00:00'
   ALD_prep_time: 2313
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -3490,6 +3593,7 @@ runs:
   from_recommendation_id: 0t5tvqa22sva30007v1hhktj5g
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tvxt065vqb000q38p1c9gjc
+  run_start_time_utc: '2025-09-05T13:02:44.012077+00:00'
   ALD_prep_time: 3349
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -3522,6 +3626,7 @@ runs:
   from_recommendation_id: 0t5tvxszj1reb000asf1nc5nww
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5twank39y050009hxgdxcq9m
+  run_start_time_utc: '2025-09-05T13:16:27.194031+00:00'
   ALD_prep_time: 2158
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -3554,6 +3659,7 @@ runs:
   from_recommendation_id: 0t5twanjd9wa7000c8581e80eg
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5twkavmsrhf000h3pcrhafc4
+  run_start_time_utc: '2025-09-05T13:25:41.728044+00:00'
   ALD_prep_time: 1142
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -3586,6 +3692,7 @@ runs:
   from_recommendation_id: 0t5twkav0dx4v000xsk277emd0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5twrz3gsv6q0008d4kw1nax0
+  run_start_time_utc: '2025-09-05T13:31:42.220313+00:00'
   ALD_prep_time: 269
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -3618,6 +3725,7 @@ runs:
   from_recommendation_id: 0t5twrz2t9z6z0009zpx3by6j8
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tx1s37dt9d000ywkk1q49dg
+  run_start_time_utc: '2025-09-05T13:41:06.201974+00:00'
   ALD_prep_time: 550
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -3650,6 +3758,7 @@ runs:
   from_recommendation_id: 0t5tx1s2jxxax000fdqbtk6far
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5txc0fgxrq3000zmpyr5e9xw
+  run_start_time_utc: '2025-09-05T13:52:00.970481+00:00'
   ALD_prep_time: 2260
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -3682,6 +3791,7 @@ runs:
   from_recommendation_id: 0t5txc0evnvpv000janj7rvmvm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5txm28anzp9000eqt0734jyg
+  run_start_time_utc: '2025-09-05T14:00:36.520987+00:00'
   ALD_prep_time: 1976
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -3714,6 +3824,7 @@ runs:
   from_recommendation_id: 0t5txm27p1tjs0003sn7fakhww
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5txr21anvns00030afn8z6mg
+  run_start_time_utc: '2025-09-05T14:04:52.083364+00:00'
   ALD_prep_time: 305
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -3746,6 +3857,7 @@ runs:
   from_recommendation_id: 0t5txr20nsy41000brr4cwzvwm
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5ty1c8p5rfq0003zhg72mggg
+  run_start_time_utc: '2025-09-05T14:14:48.543228+00:00'
   ALD_prep_time: 1072
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -3778,6 +3890,7 @@ runs:
   from_recommendation_id: 0t5ty1c81hykq000vbjwb4sc7m
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tybmatdych000wk9n7zzxsc
+  run_start_time_utc: '2025-09-05T14:25:44.676709+00:00'
   ALD_prep_time: 1626
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -3810,6 +3923,7 @@ runs:
   from_recommendation_id: 0t5tybma2hzkn000zw773tftnr
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tynwmz5xxn000hjgjjsr7sr
+  run_start_time_utc: '2025-09-05T14:36:41.310972+00:00'
   ALD_prep_time: 3496
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -3842,6 +3956,7 @@ runs:
   from_recommendation_id: 0t5tynwm65wwn000rzax3b100w
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0t5tz20wnxw0v000qc4yhrhat0
+  run_start_time_utc: '2025-09-05T14:49:37.792847+00:00'
   ALD_prep_time: 3587
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -3874,6 +3989,7 @@ runs:
   from_recommendation_id: 0t5tz20w0hs19000s91was2fa0
   campaign_id: 0t5t37dhzxrwf0003v982kgb8r
 - run_id: 0tdzbpabe9r0q000k0hjshvy5w
+  run_start_time_utc: '2026-03-22T03:10:12.715333+00:00'
   ALD_prep_time: 697
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -3906,6 +4022,7 @@ runs:
   from_recommendation_id: 0tdzbpaaadt6f0004ptbq4t02w
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzbz9x1xwdv000b2rkfwxxmw
+  run_start_time_utc: '2026-03-22T03:19:47.816297+00:00'
   ALD_prep_time: 3643
   ALD_purge_flow_rate: 14
   ALD_purge_plasma_flow_rate: 0
@@ -3938,6 +4055,7 @@ runs:
   from_recommendation_id: 0tdzbz9wchx2x00079c0n3tcgg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzcb88psvsv000c2mfbt2q6w
+  run_start_time_utc: '2026-03-22T03:32:32.544550+00:00'
   ALD_prep_time: 243
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -3970,6 +4088,7 @@ runs:
   from_recommendation_id: 0tdzcb87zsrtq000ztbzn2ews4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzcj7s3dwkn000ybzb41qajw
+  run_start_time_utc: '2026-03-22T03:39:59.569232+00:00'
   ALD_prep_time: 1473
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -4002,6 +4121,7 @@ runs:
   from_recommendation_id: 0tdzcj7rcxt71000m3d0tdj2r8
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzcv6kf5vhb000bdcn35tc28
+  run_start_time_utc: '2026-03-22T03:49:33.217149+00:00'
   ALD_prep_time: 3326
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -4034,6 +4154,7 @@ runs:
   from_recommendation_id: 0tdzcv6jextnz000j4nyfdtzf0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzd4cy35zd3000pvn1cgbt0c
+  run_start_time_utc: '2026-03-22T03:59:21.881330+00:00'
   ALD_prep_time: 232
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -4066,6 +4187,7 @@ runs:
   from_recommendation_id: 0tdzd4cwrxv2b00053kbxa35tw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzdcyrshvrd0000zddfhsktw
+  run_start_time_utc: '2026-03-22T04:08:29.549919+00:00'
   ALD_prep_time: 2371
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -4098,6 +4220,7 @@ runs:
   from_recommendation_id: 0tdzdcyr49sq9000g5yaht61r0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzdjc9q5xc1000kfbbnyd7hc
+  run_start_time_utc: '2026-03-22T04:14:16.607830+00:00'
   ALD_prep_time: 2474
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -4130,6 +4253,7 @@ runs:
   from_recommendation_id: 0tdzdjc92xx1b000zbzwsj6sdc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzdsgm5xvp10000wmxq41edr
+  run_start_time_utc: '2026-03-22T04:21:53.261587+00:00'
   ALD_prep_time: 2438
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -4162,6 +4286,7 @@ runs:
   from_recommendation_id: 0tdzdsgke5shx000g7k3hwhhe0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdze4e5edwwx000xj1kpr30x4
+  run_start_time_utc: '2026-03-22T04:33:32.340726+00:00'
   ALD_prep_time: 1853
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -4194,6 +4319,7 @@ runs:
   from_recommendation_id: 0tdze4e4n9r5h000fxxg1f373r
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzehz075zt50007nqss3r2gm
+  run_start_time_utc: '2026-03-22T04:47:58.014154+00:00'
   ALD_prep_time: 2728
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -4226,6 +4352,7 @@ runs:
   from_recommendation_id: 0tdzehyzfnwn5000x2skjcm5kw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzet1nw9v73000r60zw4240g
+  run_start_time_utc: '2026-03-22T04:56:35.367774+00:00'
   ALD_prep_time: 3872
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -4258,6 +4385,7 @@ runs:
   from_recommendation_id: 0tdzet1n9dsdz000gqq3sk40xg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzf39pknrvx000hkkhnqqyaw
+  run_start_time_utc: '2026-03-22T05:06:27.413357+00:00'
   ALD_prep_time: 3333
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -4290,6 +4418,7 @@ runs:
   from_recommendation_id: 0tdzf39nqns7f0003pk4khe1vm
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzfatya5x050009v7c93evh0
+  run_start_time_utc: '2026-03-22T05:14:29.894928+00:00'
   ALD_prep_time: 1277
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -4322,6 +4451,7 @@ runs:
   from_recommendation_id: 0tdzfatxbnvdx000j93nht8fhc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzfjaff1xvx000vhq64hsbn8
+  run_start_time_utc: '2026-03-22T05:22:28.966976+00:00'
   ALD_prep_time: 2805
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -4354,6 +4484,7 @@ runs:
   from_recommendation_id: 0tdzfjaevhtzs000h8gdgcaskg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzfsbpe1w430003smasp71ym
+  run_start_time_utc: '2026-03-22T05:29:59.402470+00:00'
   ALD_prep_time: 1371
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -4386,6 +4517,7 @@ runs:
   from_recommendation_id: 0tdzfsbnrdras000jj2car147m
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzfy4ct5zs5000ambjxf88zm
+  run_start_time_utc: '2026-03-22T05:35:04.801263+00:00'
   ALD_prep_time: 3899
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -4418,6 +4550,7 @@ runs:
   from_recommendation_id: 0tdzfy4c0xysq000xmn4yphkv4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzg6hktxsjv000vpchf920rw
+  run_start_time_utc: '2026-03-22T05:44:03.240039+00:00'
   ALD_prep_time: 1489
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -4450,6 +4583,7 @@ runs:
   from_recommendation_id: 0tdzg6hjkszmd00078pqx0yy64
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzghfj0hy4z000xr2860tagg
+  run_start_time_utc: '2026-03-22T05:55:43.126164+00:00'
   ALD_prep_time: 2375
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -4482,6 +4616,7 @@ runs:
   from_recommendation_id: 0tdzghfgyxz6z000qnt9bxr9rr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzgpzwx5y9n000dmja9fr62r
+  run_start_time_utc: '2026-03-22T06:01:35.807077+00:00'
   ALD_prep_time: 3793
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -4514,6 +4649,7 @@ runs:
   from_recommendation_id: 0tdzgpzwa9v5k0005zm82r6xxg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzgzhkzdvmd000ttrj2gj9k4
+  run_start_time_utc: '2026-03-22T06:10:43.248890+00:00'
   ALD_prep_time: 3388
   ALD_purge_flow_rate: 4
   ALD_purge_plasma_flow_rate: 0
@@ -4546,6 +4682,7 @@ runs:
   from_recommendation_id: 0tdzgzhkaxsy50001mmb8aghg8
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzh7bemhxz900099j44gf7fr
+  run_start_time_utc: '2026-03-22T06:19:02.915221+00:00'
   ALD_prep_time: 3665
   ALD_purge_flow_rate: 3
   ALD_purge_plasma_flow_rate: 0
@@ -4578,6 +4715,7 @@ runs:
   from_recommendation_id: 0tdzh7bd4dz8h000dfre9dbdf0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzhegt0sxzz000faf5y0sfq8
+  run_start_time_utc: '2026-03-22T06:26:41.626648+00:00'
   ALD_prep_time: 699
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -4610,6 +4748,7 @@ runs:
   from_recommendation_id: 0tdzhegs8xyqq000rnmfjx6jw4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzhmq175r2x000emj1c39r0r
+  run_start_time_utc: '2026-03-22T06:33:18.076419+00:00'
   ALD_prep_time: 2429
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -4642,6 +4781,7 @@ runs:
   from_recommendation_id: 0tdzhmq0hnyqz000skjk84knyc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzhyfqdstvz000s3cwsvcxar
+  run_start_time_utc: '2026-03-22T06:43:43.464443+00:00'
   ALD_prep_time: 2237
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -4674,6 +4814,7 @@ runs:
   from_recommendation_id: 0tdzhyfphht1n0003jggdxrg04
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzj7s3gsrqn000c8t0w89wc4
+  run_start_time_utc: '2026-03-22T06:53:38.220237+00:00'
   ALD_prep_time: 2395
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -4706,6 +4847,7 @@ runs:
   from_recommendation_id: 0tdzj7s2dxx03000tw19znzvdc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzjm2jr5szk000d1sr75czm0
+  run_start_time_utc: '2026-03-22T07:06:45.172180+00:00'
   ALD_prep_time: 2687
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -4738,6 +4880,7 @@ runs:
   from_recommendation_id: 0tdzjm2hyhy07000121ey72skr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzjwxk0nr15000b1kcr3k0yw
+  run_start_time_utc: '2026-03-22T07:16:11.188722+00:00'
   ALD_prep_time: 1138
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -4770,6 +4913,7 @@ runs:
   from_recommendation_id: 0tdzjwxhsnsrd000wkrjdnfebw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzk9mwsdw03000afzkd2esrg
+  run_start_time_utc: '2026-03-22T07:29:45.799683+00:00'
   ALD_prep_time: 1416
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -4802,6 +4946,7 @@ runs:
   from_recommendation_id: 0tdzk9mw65vp50007nnwh1c9a0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzkjc1dxyyx000jqtfjw9c80
+  run_start_time_utc: '2026-03-22T07:39:04.089812+00:00'
   ALD_prep_time: 1677
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -4834,6 +4979,7 @@ runs:
   from_recommendation_id: 0tdzkjc0hxryd000mna1s26kqw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzkw38nnzdk000xs344kwe68
+  run_start_time_utc: '2026-03-22T07:49:26.542463+00:00'
   ALD_prep_time: 1815
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -4866,6 +5012,7 @@ runs:
   from_recommendation_id: 0tdzkw380hs15000ebx81ws9jw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzm6wkf9vx1000e5eag7f9km
+  run_start_time_utc: '2026-03-22T08:00:57.217404+00:00'
   ALD_prep_time: 1214
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -4898,6 +5045,7 @@ runs:
   from_recommendation_id: 0tdzm6wjwdw670008gtfkrq4er
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzmczt8sw4s00098y2hgk30c
+  run_start_time_utc: '2026-03-22T08:07:27.642216+00:00'
   ALD_prep_time: 3953
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -4930,6 +5078,7 @@ runs:
   from_recommendation_id: 0tdzmczsnsrnn00032akht4820
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzms6m95s0s000a3v96byma4
+  run_start_time_utc: '2026-03-22T08:20:29.267853+00:00'
   ALD_prep_time: 928
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -4962,6 +5111,7 @@ runs:
   from_recommendation_id: 0tdzms6kgnv5x000q0xwr72878
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzn3y311tyf0009wcazyz0cw
+  run_start_time_utc: '2026-03-22T08:31:56.189543+00:00'
   ALD_prep_time: 3825
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -4994,6 +5144,7 @@ runs:
   from_recommendation_id: 0tdzn3y24nybd000payj08586g
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdznbykdsr910001bh75g0cac
+  run_start_time_utc: '2026-03-22T08:40:29.214364+00:00'
   ALD_prep_time: 808
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -5026,6 +5177,7 @@ runs:
   from_recommendation_id: 0tdznbyjshsv1000rdyqf2y2vc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdznhs65nxk3000rd8z1hjan8
+  run_start_time_utc: '2026-03-22T08:46:42.386157+00:00'
   ALD_prep_time: 3348
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -5058,6 +5210,7 @@ runs:
   from_recommendation_id: 0tdznhs5j5sxb00044q8myyzyg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdznt31xnrk10001teh68fsp8
+  run_start_time_utc: '2026-03-22T08:55:34.120379+00:00'
   ALD_prep_time: 3946
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -5090,6 +5243,7 @@ runs:
   from_recommendation_id: 0tdznt30t1s0n000qhgvaz5w50
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzp1th6xt8h000g3aghps4q8
+  run_start_time_utc: '2026-03-22T09:03:49.075997+00:00'
   ALD_prep_time: 1100
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -5122,6 +5276,7 @@ runs:
   from_recommendation_id: 0tdzp1tgk9rxd0002ze78a6kd0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzpbqch9zqh000xqn4rn2960
+  run_start_time_utc: '2026-03-22T09:14:22.783927+00:00'
   ALD_prep_time: 784
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -5154,6 +5309,7 @@ runs:
   from_recommendation_id: 0tdzpbqbv1tb7000ggqczewqnc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzphqskds6d000dcsztekgp0
+  run_start_time_utc: '2026-03-22T09:20:47.600378+00:00'
   ALD_prep_time: 309
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -5186,6 +5342,7 @@ runs:
   from_recommendation_id: 0tdzphqs0hyrx000kmw77dqpw8
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzpwcd3xtth000xptksx2teg
+  run_start_time_utc: '2026-03-22T09:32:08.820155+00:00'
   ALD_prep_time: 169
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -5218,6 +5375,7 @@ runs:
   from_recommendation_id: 0tdzpwcc8dx4v0004642x8jgbg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzq6cjfhx4s0000a9kwgqgcw
+  run_start_time_utc: '2026-03-22T09:42:49.155431+00:00'
   ALD_prep_time: 660
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -5250,6 +5408,7 @@ runs:
   from_recommendation_id: 0tdzq6ch8hzdd0009b6qm9cpn4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzqekfehvqn000bzx0bx3c20
+  run_start_time_utc: '2026-03-22T09:51:34.965934+00:00'
   ALD_prep_time: 2445
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -5282,6 +5441,7 @@ runs:
   from_recommendation_id: 0tdzqekersr77000y28qhjjtfw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzqkzzrhs4q000bhvctj61er
+  run_start_time_utc: '2026-03-22T09:57:19.985387+00:00'
   ALD_prep_time: 1022
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -5314,6 +5474,7 @@ runs:
   from_recommendation_id: 0tdzqkzz49rz9000ta5mcmeph8
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzqx9kk9x39000r6zjx4tj0m
+  run_start_time_utc: '2026-03-22T10:07:15.225253+00:00'
   ALD_prep_time: 1590
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -5346,6 +5507,7 @@ runs:
   from_recommendation_id: 0tdzqx9jrnxg5000jbdfew6nac
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzr5dn9sz1b000es0k3514mc
+  run_start_time_utc: '2026-03-22T10:15:55.331758+00:00'
   ALD_prep_time: 1498
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -5378,6 +5540,7 @@ runs:
   from_recommendation_id: 0tdzr5dmasyps000mktveyvj2m
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzrdrtf1z5z000jwejdvptt4
+  run_start_time_utc: '2026-03-22T10:24:49.654516+00:00'
   ALD_prep_time: 1025
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -5410,6 +5573,7 @@ runs:
   from_recommendation_id: 0tdzrdrsghxnn0005nbby7hw2m
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzrrkw1nwrb000pe91vxw4bm
+  run_start_time_utc: '2026-03-22T10:36:23.753319+00:00'
   ALD_prep_time: 3437
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -5442,6 +5606,7 @@ runs:
   from_recommendation_id: 0tdzrrkv0sr170008hwt1am860
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzs25gthznx000mzxrd4de4g
+  run_start_time_utc: '2026-03-22T10:46:35.051992+00:00'
   ALD_prep_time: 997
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -5474,6 +5639,7 @@ runs:
   from_recommendation_id: 0tdzs25fjsvyx00024jzht2cmr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzs9cfrdvck000ydndaf9xkw
+  run_start_time_utc: '2026-03-22T10:54:16.985211+00:00'
   ALD_prep_time: 2791
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -5506,6 +5672,7 @@ runs:
   from_recommendation_id: 0tdzs9cf55r67000ymg9745wbc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzsh71dhvj7000vr1tyw1txr
+  run_start_time_utc: '2026-03-22T11:02:38.088976+00:00'
   ALD_prep_time: 1775
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -5538,6 +5705,7 @@ runs:
   from_recommendation_id: 0tdzsh70shzv5000ygvx89q2vm
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzsqssm1ztd000vjwtey5tec
+  run_start_time_utc: '2026-03-22T11:09:39.601801+00:00'
   ALD_prep_time: 2589
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -5570,6 +5738,7 @@ runs:
   from_recommendation_id: 0tdzsqss0sxp30004jbaw55kw4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzt21p9xtnz000g4283axvs0
+  run_start_time_utc: '2026-03-22T11:20:35.394369+00:00'
   ALD_prep_time: 2649
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -5602,6 +5771,7 @@ runs:
   from_recommendation_id: 0tdzt21nhhs5n000b6hxcqk654
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdztcc40ht43000dy7b6hj9r8
+  run_start_time_utc: '2026-03-22T11:31:36.251041+00:00'
   ALD_prep_time: 3645
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -5634,6 +5804,7 @@ runs:
   from_recommendation_id: 0tdztcc3b5tkh0004wnt9ymncw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdztr085xtws000wernzjydy4
+  run_start_time_utc: '2026-03-22T11:44:00.511563+00:00'
   ALD_prep_time: 2608
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -5666,6 +5837,7 @@ runs:
   from_recommendation_id: 0tdztr07jdv17000detygyjyv4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzv2367ssv3000xyc8vyn90r
+  run_start_time_utc: '2026-03-22T11:54:46.390193+00:00'
   ALD_prep_time: 710
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -5698,6 +5870,7 @@ runs:
   from_recommendation_id: 0tdzv235jxr2s000kj2vrch18w
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzv8jz75rxf00084qgt970m8
+  run_start_time_utc: '2026-03-22T12:01:41.951444+00:00'
   ALD_prep_time: 2520
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -5730,6 +5903,7 @@ runs:
   from_recommendation_id: 0tdzv8jyj1vpb000q8bwv0y064
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzvexfjsv5h0007kej1r8snc
+  run_start_time_utc: '2026-03-22T12:08:26.974218+00:00'
   ALD_prep_time: 3693
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -5762,6 +5936,7 @@ runs:
   from_recommendation_id: 0tdzvexeydrfz000f0g8rdrec0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzvsqr81z0q000arzb3b86am
+  run_start_time_utc: '2026-03-22T12:19:59.515839+00:00'
   ALD_prep_time: 554
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -5794,6 +5969,7 @@ runs:
   from_recommendation_id: 0tdzvsqqbss7k000ntyt95abym
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzw2njvxrwk000rmd83896er
+  run_start_time_utc: '2026-03-22T12:29:31.179471+00:00'
   ALD_prep_time: 3060
   ALD_purge_flow_rate: 8
   ALD_purge_plasma_flow_rate: 0
@@ -5826,6 +6002,7 @@ runs:
   from_recommendation_id: 0tdzw2nht1wn5000g88texmwrr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzwbn7t5stz000w6k3hkhv88
+  run_start_time_utc: '2026-03-22T12:39:06.488582+00:00'
   ALD_prep_time: 3221
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -5858,6 +6035,7 @@ runs:
   from_recommendation_id: 0tdzwbn77swz1000mns5cbpbb8
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzwp54s5v89000kqkgxj5ft8
+  run_start_time_utc: '2026-03-22T12:50:18.299172+00:00'
   ALD_prep_time: 665
   ALD_purge_flow_rate: 3
   ALD_purge_plasma_flow_rate: 0
@@ -5890,6 +6068,7 @@ runs:
   from_recommendation_id: 0tdzwp5439xds000tcj5vnwesm
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzx1957swc9000fxgtcac394
+  run_start_time_utc: '2026-03-22T13:02:10.327770+00:00'
   ALD_prep_time: 2071
   ALD_purge_flow_rate: 6
   ALD_purge_plasma_flow_rate: 0
@@ -5922,6 +6101,7 @@ runs:
   from_recommendation_id: 0tdzx194khw3n0008pm6w5rtt0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzxarqads2v000ajh9m5w0v4
+  run_start_time_utc: '2026-03-22T13:12:17.457797+00:00'
   ALD_prep_time: 2066
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -5954,6 +6134,7 @@ runs:
   from_recommendation_id: 0tdzxarpddzxx0006t5az4y0dg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzxkbq29yks000vff16ssz5r
+  run_start_time_utc: '2026-03-22T13:21:27.442096+00:00'
   ALD_prep_time: 2858
   ALD_purge_flow_rate: 18
   ALD_purge_plasma_flow_rate: 0
@@ -5986,6 +6167,7 @@ runs:
   from_recommendation_id: 0tdzxkbnkxykb000gvzg3ardew
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzxr9rb5yjb000f4ekbgtzs0
+  run_start_time_utc: '2026-03-22T13:26:43.521929+00:00'
   ALD_prep_time: 1299
   ALD_purge_flow_rate: 12
   ALD_purge_plasma_flow_rate: 0
@@ -6018,6 +6200,7 @@ runs:
   from_recommendation_id: 0tdzxr9qr1vh5000tvy611gfnr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzy1p48dtd1000xx06g7xtem
+  run_start_time_utc: '2026-03-22T13:36:44.266431+00:00'
   ALD_prep_time: 2488
   ALD_purge_flow_rate: 13
   ALD_purge_plasma_flow_rate: 0
@@ -6050,6 +6233,7 @@ runs:
   from_recommendation_id: 0tdzy1p3fxrjf000htsrfj4zf4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzy1zx5dxn50008kc3wrvjm4
+  run_start_time_utc: '2026-03-22T13:37:03.823171+00:00'
   ALD_prep_time: 1430
   ALD_purge_flow_rate: 11
   ALD_purge_plasma_flow_rate: 0
@@ -6082,6 +6266,7 @@ runs:
   from_recommendation_id: 0tdzy1zw6szbk0001epx0e4zpw
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzy7f9jsvjk000va9zpmfpb0
+  run_start_time_utc: '2026-03-22T13:42:54.599230+00:00'
   ALD_prep_time: 2848
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
@@ -6114,6 +6299,7 @@ runs:
   from_recommendation_id: 0tdzy7f8qht2f0007k0h2wyjjg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzyd89fhwxb0005zrxv1545g
+  run_start_time_utc: '2026-03-22T13:49:04.592923+00:00'
   ALD_prep_time: 795
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -6146,6 +6332,7 @@ runs:
   from_recommendation_id: 0tdzyd88v9x9k00049qpz7bdr0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzynmkzxv03000vdcbwf2jv0
+  run_start_time_utc: '2026-03-22T13:58:01.249847+00:00'
   ALD_prep_time: 3984
   ALD_purge_flow_rate: 17
   ALD_purge_plasma_flow_rate: 0
@@ -6178,6 +6365,7 @@ runs:
   from_recommendation_id: 0tdzynmk3svps0006b2sb1bhjr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzz1knrnxs3000e4nyjeemtw
+  run_start_time_utc: '2026-03-22T14:10:47.360772+00:00'
   ALD_prep_time: 1148
   ALD_purge_flow_rate: 10
   ALD_purge_plasma_flow_rate: 0
@@ -6210,6 +6398,7 @@ runs:
   from_recommendation_id: 0tdzz1kmg5t4h000hjzh2brhpr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzz9xq4nx07000manb953wdw
+  run_start_time_utc: '2026-03-22T14:19:39.446686+00:00'
   ALD_prep_time: 2220
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -6242,6 +6431,7 @@ runs:
   from_recommendation_id: 0tdzz9xp15w29000bqw7xevx5g
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzzja0vdykk000x2nbhg6dww
+  run_start_time_utc: '2026-03-22T14:28:36.053668+00:00'
   ALD_prep_time: 666
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -6274,6 +6464,7 @@ runs:
   from_recommendation_id: 0tdzzja061t7s000edqwg18gpc
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0tdzzvqaaxshh000n3d1ck0z6g
+  run_start_time_utc: '2026-03-22T14:38:38.646287+00:00'
   ALD_prep_time: 1269
   ALD_purge_flow_rate: 2
   ALD_purge_plasma_flow_rate: 0
@@ -6306,6 +6497,7 @@ runs:
   from_recommendation_id: 0tdzzvq9phwax000m98x5ewwc8
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te0042j1xykf000gp2t9g0aa8
+  run_start_time_utc: '2026-03-22T14:47:33.128864+00:00'
   ALD_prep_time: 3474
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -6338,6 +6530,7 @@ runs:
   from_recommendation_id: 0te0042gkhz8v000j5ca75wdzg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te00g4zmxtth000dez1qn5hs8
+  run_start_time_utc: '2026-03-22T15:00:25.978358+00:00'
   ALD_prep_time: 2500
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -6370,6 +6563,7 @@ runs:
   from_recommendation_id: 0te00g4z0hwas000hs10dbafcg
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te00q2d69v230004fqs0sz744
+  run_start_time_utc: '2026-03-22T15:07:48.824800+00:00'
   ALD_prep_time: 1327
   ALD_purge_flow_rate: 19
   ALD_purge_plasma_flow_rate: 0
@@ -6402,6 +6596,7 @@ runs:
   from_recommendation_id: 0te00q2ch1vcx000ek1cqrjnem
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te01319shyrz000bwh7cmba28
+  run_start_time_utc: '2026-03-22T15:20:34.612512+00:00'
   ALD_prep_time: 3260
   ALD_purge_flow_rate: 9
   ALD_purge_plasma_flow_rate: 0
@@ -6434,6 +6629,7 @@ runs:
   from_recommendation_id: 0te01318rsvtd000d4129qt07g
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te01bjn29xwd000mbvb40xdr0
+  run_start_time_utc: '2026-03-22T15:29:41.317074+00:00'
   ALD_prep_time: 1200
   ALD_purge_flow_rate: 1
   ALD_purge_plasma_flow_rate: 0
@@ -6466,6 +6662,7 @@ runs:
   from_recommendation_id: 0te01bjkj9tsk0007kf7fh2a84
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te01khdhhzak000mzdbtrr88m
+  run_start_time_utc: '2026-03-22T15:38:10.846903+00:00'
   ALD_prep_time: 2440
   ALD_purge_flow_rate: 15
   ALD_purge_plasma_flow_rate: 0
@@ -6498,6 +6695,7 @@ runs:
   from_recommendation_id: 0te01khchdzgx00028263w4tj4
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te01t5jvxw7k000n068dm7aqm
+  run_start_time_utc: '2026-03-22T15:45:15.179573+00:00'
   ALD_prep_time: 723
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -6530,6 +6728,7 @@ runs:
   from_recommendation_id: 0te01t5j8dyev000qhgttav4f0
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te022se7xsgd000nkk4wsfwf8
+  run_start_time_utc: '2026-03-22T15:54:26.890427+00:00'
   ALD_prep_time: 2254
   ALD_purge_flow_rate: 7
   ALD_purge_plasma_flow_rate: 0
@@ -6562,6 +6761,7 @@ runs:
   from_recommendation_id: 0te022sdaht0z000607yxxwtsr
   campaign_id: 0tdz7kh2xswb9000yz10vxyjdr
 - run_id: 0te02d7tbnsbv000m18tpes1rc
+  run_start_time_utc: '2026-03-22T16:05:35.647747+00:00'
   ALD_prep_time: 2800
   ALD_purge_flow_rate: 16
   ALD_purge_plasma_flow_rate: 0
