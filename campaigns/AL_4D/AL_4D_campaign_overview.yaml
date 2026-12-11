@@ -114,6 +114,11 @@ configs:
 runs:
 - run_id: 0t49dprknhsak000c3k693h2qg
   run_start_time_utc: '2025-07-30T00:56:17.229533+00:00'
+  dep_rate_refellips: 0.05102379923749488
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -147,6 +152,11 @@ runs:
   campaign_id: 0t49dprjynzhz000esnegj1jk8
 - run_id: 0t49dy39mny8k000ng6241k8mw
   run_start_time_utc: '2025-07-30T01:04:06.602974+00:00'
+  dep_rate_refellips: 0.13622154441557258
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -180,6 +190,11 @@ runs:
   campaign_id: 0t49dprjynzhz000esnegj1jk8
 - run_id: 0t49e65mbdz3v000n2g27rnp10
   run_start_time_utc: '2025-07-30T01:12:43.272434+00:00'
+  dep_rate_refellips: 0.06275916313233276
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -213,6 +228,11 @@ runs:
   campaign_id: 0t49dprjynzhz000esnegj1jk8
 - run_id: 0t49ed0xmxvaf000zf6x8d54dm
   run_start_time_utc: '2025-07-30T01:20:01.853373+00:00'
+  dep_rate_refellips: 0.11688715612044495
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -246,6 +266,11 @@ runs:
   campaign_id: 0t49dprjynzhz000esnegj1jk8
 - run_id: 0t49em4gx1v1q00040qzs718p8
   run_start_time_utc: '2025-07-30T01:27:37.056734+00:00'
+  dep_rate_refellips: 0.1812016420150323
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -279,6 +304,11 @@ runs:
   campaign_id: 0t49dprjynzhz000esnegj1jk8
 - run_id: 0t49fgtym9z2q000zg27sfdhv8
   run_start_time_utc: '2025-07-30T01:58:13.914767+00:00'
+  dep_rate_refellips: 0.12265060856495712
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -312,6 +342,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49frv5d9t6x0000wb3k294qm
   run_start_time_utc: '2025-07-30T02:06:46.338446+00:00'
+  dep_rate_refellips: 0.16647573946294986
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -345,6 +380,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49fzagjnt8q0005f39b7qm88
   run_start_time_utc: '2025-07-30T02:13:41.036446+00:00'
+  dep_rate_refellips: 0.17975172675367906
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -378,6 +418,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49gam7q9w29000tdtsw6pr8g
   run_start_time_utc: '2025-07-30T02:25:44.483034+00:00'
+  dep_rate_refellips: 0.0011139418528286196
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -411,6 +456,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49gnsgdsymb0001a1zt7xstm
   run_start_time_utc: '2025-07-30T02:37:39.027058+00:00'
+  dep_rate_refellips: 0.002255672580655675
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -444,6 +494,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49grc975sx10007cj3zznc5g
   run_start_time_utc: '2025-07-30T02:40:24.576474+00:00'
+  dep_rate_refellips: 0.18702243363020674
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -477,6 +532,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49h2wbkhzdf000ksdm0sr984
   run_start_time_utc: '2025-07-30T02:51:36.725812+00:00'
+  dep_rate_refellips: 0.15884822702894882
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -510,6 +570,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49hgbmbsy5n000mnjt1v8sgg
   run_start_time_utc: '2025-07-30T03:05:59.273138+00:00'
+  dep_rate_refellips: 0.14024360863067362
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -543,6 +608,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49hm6x9dyfs000demv02e770
   run_start_time_utc: '2025-07-30T03:10:05.831009+00:00'
+  dep_rate_refellips: 0.07029923104988703
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -576,6 +646,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49hvss91w1b000587m5dg6r0
   run_start_time_utc: '2025-07-30T03:18:11.580201+00:00'
+  dep_rate_refellips: 0.17642644360148022
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -609,6 +684,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49j48rchzx1000nvm62vzafg
   run_start_time_utc: '2025-07-30T03:27:13.524655+00:00'
+  dep_rate_refellips: 0.15797652496022335
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -642,6 +722,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49jge4sxrgn000pej6t1621g
   run_start_time_utc: '2025-07-30T03:40:12.300553+00:00'
+  dep_rate_refellips: 0.002138735149062652
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -675,6 +760,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49jnbxkxrzd000bdtaxtta3r
   run_start_time_utc: '2025-07-30T03:45:27.851348+00:00'
+  dep_rate_refellips: 0.19639400749187336
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -708,6 +798,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49jxtbaxx3n0002g6kxt4z7c
   run_start_time_utc: '2025-07-30T03:54:28.708896+00:00'
+  dep_rate_refellips: 0.0023483889706594446
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -741,6 +836,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49k1ywshxhb000n9tz7ag6q0
   run_start_time_utc: '2025-07-30T03:58:53.799974+00:00'
+  dep_rate_refellips: 0.21100827212362044
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -774,6 +874,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49kbhfpns7k000b6s08cbe00
   run_start_time_utc: '2025-07-30T04:09:06.981727+00:00'
+  dep_rate_refellips: 0.09578002506987221
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -807,6 +912,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49kervghsxf0007m76d3gp08
   run_start_time_utc: '2025-07-30T04:12:33.719785+00:00'
+  dep_rate_refellips: 0.18049227420375302
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -840,6 +950,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49ktp415wd5000gtfe5xf5y0
   run_start_time_utc: '2025-07-30T04:25:16.252332+00:00'
+  dep_rate_refellips: 0.18386056502882966
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -873,6 +988,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49m0j12szxf000g2qqpqr788
   run_start_time_utc: '2025-07-30T04:31:32.068113+00:00'
+  dep_rate_refellips: 0.14938386973217394
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -906,6 +1026,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49m715phyys000cbwm1ncvhc
   run_start_time_utc: '2025-07-30T04:38:26.356658+00:00'
+  dep_rate_refellips: 0.0021905979348012237
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -939,6 +1064,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49mgmybsv87000akstqcewa4
   run_start_time_utc: '2025-07-30T04:48:41.898049+00:00'
+  dep_rate_refellips: 0.004777394580990243
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -972,6 +1102,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49msfk79y7f000cr632vdz1r
   run_start_time_utc: '2025-07-30T04:58:07.201850+00:00'
+  dep_rate_refellips: 0.21227092472710807
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1005,6 +1140,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49n2ja4nr9h000nrjw00dj1m
   run_start_time_utc: '2025-07-30T05:07:48.634042+00:00'
+  dep_rate_refellips: 0.16857254663808874
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1038,6 +1178,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49nfarmdwrb000qcv264ybc4
   run_start_time_utc: '2025-07-30T05:21:25.539940+00:00'
+  dep_rate_refellips: 0.1694432510318022
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1071,6 +1216,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49nt38j1vm70005scy9yws68
   run_start_time_utc: '2025-07-30T05:32:54.535267+00:00'
+  dep_rate_refellips: 0.11466310219068017
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1104,6 +1254,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49nz44fxzhn000hsf5jtmghg
   run_start_time_utc: '2025-07-30T05:38:16.281236+00:00'
+  dep_rate_refellips: 0.10352775582200476
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1137,6 +1292,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49p8h0ant6k000yz78mefch0
   run_start_time_utc: '2025-07-30T05:48:18.020819+00:00'
+  dep_rate_refellips: 0.17763463176127886
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1170,6 +1330,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49pjhe85vfq0004ex9c0hepg
   run_start_time_utc: '2025-07-30T05:58:58.890976+00:00'
+  dep_rate_refellips: 0.19015240691909757
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1203,6 +1368,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49pxjyedxzf0005my0wv08km
   run_start_time_utc: '2025-07-30T06:10:45.903259+00:00'
+  dep_rate_refellips: 0.173050069602854
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1236,6 +1406,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49q4t9pxxtk0004j2y367c6g
   run_start_time_utc: '2025-07-30T06:18:28.607356+00:00'
+  dep_rate_refellips: 0.09448221970486255
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1269,6 +1444,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49qc23v1wsb000y3rnffdgy8
   run_start_time_utc: '2025-07-30T06:26:12.240381+00:00'
+  dep_rate_refellips: 0.001841625262729453
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1302,6 +1482,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49qjhxddx97000z4n35z12kr
   run_start_time_utc: '2025-07-30T06:33:07.838784+00:00'
+  dep_rate_refellips: 0.20371505223982694
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1335,6 +1520,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49qs0sj1znd000a9yzd1zm1m
   run_start_time_utc: '2025-07-30T06:40:01.597890+00:00'
+  dep_rate_refellips: 0.1141501833227065
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1368,6 +1558,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49qyythxve7000sexfrb4jq8
   run_start_time_utc: '2025-07-30T06:46:21.660017+00:00'
+  dep_rate_refellips: 0.08788292058728726
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1401,6 +1596,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49rakra9yzz000zcvd6rtyq0
   run_start_time_utc: '2025-07-30T06:58:47.520233+00:00'
+  dep_rate_refellips: 0.17733208785185645
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1434,6 +1634,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49rf0dt1s1v000hfsy8rznj4
   run_start_time_utc: '2025-07-30T07:03:28.863313+00:00'
+  dep_rate_refellips: 0.16457727389916993
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1467,6 +1672,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49rteq6xxbd000yvv4jjxbp0
   run_start_time_utc: '2025-07-30T07:15:41.451091+00:00'
+  dep_rate_refellips: 0.1203538598661195
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1500,6 +1710,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49s2g3jnwb7000j2ah7fchv4
   run_start_time_utc: '2025-07-30T07:24:16.224010+00:00'
+  dep_rate_refellips: 0.1993549144789342
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1533,6 +1748,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49sb9cessmz000yptx0ap4qw
   run_start_time_utc: '2025-07-30T07:33:38.778859+00:00'
+  dep_rate_refellips: 0.18157710760528362
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1566,6 +1786,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49sm2xb9vcz000mq77e7kxng
   run_start_time_utc: '2025-07-30T07:43:01.834577+00:00'
+  dep_rate_refellips: 0.001263732952253958
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1599,6 +1824,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49svbq29s3d0007045scthfg
   run_start_time_utc: '2025-07-30T07:50:47.441928+00:00'
+  dep_rate_refellips: 0.06923682292908302
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1632,6 +1862,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49t0pmwhse9000gssj9rvtqw
   run_start_time_utc: '2025-07-30T07:56:29.305708+00:00'
+  dep_rate_refellips: 0.16721363304256825
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1665,6 +1900,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49t8tkvdvbf000e3haba0b0m
   run_start_time_utc: '2025-07-30T08:05:09.241069+00:00'
+  dep_rate_refellips: 0.09319254327240489
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1698,6 +1938,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49tjvxjdz5n000a2bhw9v9c0
   run_start_time_utc: '2025-07-30T08:15:51.848608+00:00'
+  dep_rate_refellips: 0.19964114890637866
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1731,6 +1976,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49tqrtbsw390003cwh05yqj4
   run_start_time_utc: '2025-07-30T08:21:05.648074+00:00'
+  dep_rate_refellips: 0.06437309980926459
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1764,6 +2014,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49twbkanww9000j6twbv1se8
   run_start_time_utc: '2025-07-30T08:25:59.208401+00:00'
+  dep_rate_refellips: 0.15336661664497575
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1797,6 +2052,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49v37x1szyv0000w7jn7s68w
   run_start_time_utc: '2025-07-30T08:33:19.816161+00:00'
+  dep_rate_refellips: 0.000665061958884751
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1830,6 +2090,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49va55tnwrx000ars9veb2jm
   run_start_time_utc: '2025-07-30T08:40:42.364648+00:00'
+  dep_rate_refellips: 0.12254241256618173
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1863,6 +2128,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49vm3zkssws000hyzs7tzv2m
   run_start_time_utc: '2025-07-30T08:51:19.976132+00:00'
+  dep_rate_refellips: 0.15179416207925808
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1896,6 +2166,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49vskw59xgx000akgy12vj2m
   run_start_time_utc: '2025-07-30T08:57:11.760422+00:00'
+  dep_rate_refellips: 0.1763759692262609
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1929,6 +2204,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49w13qq9tjb000sf3rq8hnz0
   run_start_time_utc: '2025-07-30T09:05:11.482989+00:00'
+  dep_rate_refellips: 0.1455538267357388
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1962,6 +2242,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49w7gc6nrts000bd9zr43apg
   run_start_time_utc: '2025-07-30T09:12:00.762965+00:00'
+  dep_rate_refellips: 0.14547887286365954
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -1995,6 +2280,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49whhn0xy2h0000p08jmg8hr
   run_start_time_utc: '2025-07-30T09:22:43.314394+00:00'
+  dep_rate_refellips: 0.08569084925287597
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2028,6 +2318,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49wqc529s3q0008xnzfpff48
   run_start_time_utc: '2025-07-30T09:28:56.316929+00:00'
+  dep_rate_refellips: 0.1376188003018887
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2061,6 +2356,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49x0vs3hyhn000pbn2fkth0r
   run_start_time_utc: '2025-07-30T09:39:03.569536+00:00'
+  dep_rate_refellips: 0.14873248627046737
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2094,6 +2394,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49xae6m1sgf000gxnexamph0
   run_start_time_utc: '2025-07-30T09:49:16.414109+00:00'
+  dep_rate_refellips: 0.09069935212488868
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2127,6 +2432,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49xfmpr1rs5000we2pfww9vr
   run_start_time_utc: '2025-07-30T09:54:49.421899+00:00'
+  dep_rate_refellips: 0.18417182139833535
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2160,6 +2470,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49xn7bs1vkq000bykr6n20mw
   run_start_time_utc: '2025-07-30T10:00:46.736439+00:00'
+  dep_rate_refellips: 0.15364024843643562
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2193,6 +2508,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49xvhz49v4z000h0bjh753e0
   run_start_time_utc: '2025-07-30T10:07:31.945897+00:00'
+  dep_rate_refellips: 0.06584572219628392
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2226,6 +2546,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49y1m259vwx000kv3s25hgfw
   run_start_time_utc: '2025-07-30T10:14:00.135373+00:00'
+  dep_rate_refellips: 0.12365918074085776
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2259,6 +2584,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49yacj2xw8d0004ts6s66n9c
   run_start_time_utc: '2025-07-30T10:23:21.130745+00:00'
+  dep_rate_refellips: 0.06525979910301953
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2292,6 +2622,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49yjte1nwjh000epjdrk2590
   run_start_time_utc: '2025-07-30T10:32:20.878314+00:00'
+  dep_rate_refellips: 0.13518957568340093
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2325,6 +2660,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49ywsvzdy0d000fe4nzfefcg
   run_start_time_utc: '2025-07-30T10:42:59.748963+00:00'
+  dep_rate_refellips: 0.16158463253754451
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2358,6 +2698,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49z50ktxwsk000aa7ppmf0ar
   run_start_time_utc: '2025-07-30T10:51:45.240137+00:00'
+  dep_rate_refellips: 0.14367559587646453
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2391,6 +2736,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49zbsw5hyrv000nh2wqxqkvw
   run_start_time_utc: '2025-07-30T10:58:59.760949+00:00'
+  dep_rate_refellips: 0.05907141914053651
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2424,6 +2774,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t49znbdp9wnf000fgrehaeav0
   run_start_time_utc: '2025-07-30T11:09:10.856100+00:00'
+  dep_rate_refellips: 0.14931879221678343
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2457,6 +2812,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a0003zdw1x0007njdfm0ny8
   run_start_time_utc: '2025-07-30T11:20:32.248903+00:00'
+  dep_rate_refellips: 0.16640467201642772
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2490,6 +2850,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a0azc4xt57000pbshttj4r4
   run_start_time_utc: '2025-07-30T11:32:14.759588+00:00'
+  dep_rate_refellips: 0.00026115728597224977
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2523,6 +2888,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a0fgqk1xwz000drwbdve3s8
   run_start_time_utc: '2025-07-30T11:37:05.474790+00:00'
+  dep_rate_refellips: 0.16003857505437244
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2556,6 +2926,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a0sqj7nrjq0003ppd7vhr5m
   run_start_time_utc: '2025-07-30T11:47:59.139910+00:00'
+  dep_rate_refellips: 0.19933968586603518
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2589,6 +2964,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a10yrpntbn000s7k9pf23gr
   run_start_time_utc: '2025-07-30T11:55:41.544261+00:00'
+  dep_rate_refellips: 0.1921494050826518
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2622,6 +3002,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a1ak23nses000tf7y1rgpq0
   run_start_time_utc: '2025-07-30T12:05:58.132125+00:00'
+  dep_rate_refellips: 0.0025223857036487675
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2655,6 +3040,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a1jdgqswkk000vb4rc0psbm
   run_start_time_utc: '2025-07-30T12:14:19.046527+00:00'
+  dep_rate_refellips: 0.17871430934340637
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2688,6 +3078,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a1sf319z8b000zvnt1ma370
   run_start_time_utc: '2025-07-30T12:21:50.190163+00:00'
+  dep_rate_refellips: 0.13602827591674682
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2721,6 +3116,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a23arp5tef000z7859tcabg
   run_start_time_utc: '2025-07-30T12:32:21.543288+00:00'
+  dep_rate_refellips: 0.16172563699787695
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2754,6 +3154,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a2c0yq5y1h0005kr6smrrkr
   run_start_time_utc: '2025-07-30T12:41:37.920351+00:00'
+  dep_rate_refellips: 0.13396702149579237
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2787,6 +3192,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a2h610xwkn000s4v8q0gdvw
   run_start_time_utc: '2025-07-30T12:47:08.064350+00:00'
+  dep_rate_refellips: 0.16130891952118215
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2820,6 +3230,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a2qmrj1x3n000pvbtq68ktc
   run_start_time_utc: '2025-07-30T12:54:01.535312+00:00'
+  dep_rate_refellips: 0.16118476110645433
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2853,6 +3268,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a31dtjswgv000f4731bca00
   run_start_time_utc: '2025-07-30T13:04:27.661759+00:00'
+  dep_rate_refellips: 0.0054622520617956275
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2886,6 +3306,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a37ctjssfx000nbmze6qrfc
   run_start_time_utc: '2025-07-30T13:10:49.661667+00:00'
+  dep_rate_refellips: 0.1555413527615942
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2919,6 +3344,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a3ffaahvmf0005m62freeg8
   run_start_time_utc: '2025-07-30T13:19:26.645619+00:00'
+  dep_rate_refellips: 0.07691390484179021
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2952,6 +3382,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a3pdhp9zb5000g2t6v9cfm4
   run_start_time_utc: '2025-07-30T13:26:51.106181+00:00'
+  dep_rate_refellips: 0.14595536694075567
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -2985,6 +3420,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a3v9vwdvp1000346hmkvk0w
   run_start_time_utc: '2025-07-30T13:32:03.743032+00:00'
+  dep_rate_refellips: 0.11039678321507011
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3018,6 +3458,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a4466s5za9000gjcchy62e0
   run_start_time_utc: '2025-07-30T13:41:32.424296+00:00'
+  dep_rate_refellips: 0.16480224184576164
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3051,6 +3496,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a4db6fxwds00096zwb9zw2m
   run_start_time_utc: '2025-07-30T13:51:18.406141+00:00'
+  dep_rate_refellips: 0.05245110530112364
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3084,6 +3534,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a4h24cswxz0006snxj4e1yw
   run_start_time_utc: '2025-07-30T13:55:16.275053+00:00'
+  dep_rate_refellips: 0.16913023906699584
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3117,6 +3572,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a4rhwa5z4d000penagvpsk4
   run_start_time_utc: '2025-07-30T14:03:15.769993+00:00'
+  dep_rate_refellips: 0.056396464548126746
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3150,6 +3610,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a4ysg1xvff000ak6gcxzw98
   run_start_time_utc: '2025-07-30T14:09:55.003768+00:00'
+  dep_rate_refellips: 0.10843957300714797
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3183,6 +3648,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a59xmwxyqf000cv9wr4wmcm
   run_start_time_utc: '2025-07-30T14:21:47.306602+00:00'
+  dep_rate_refellips: -0.0031446127476042664
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3216,6 +3686,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a5jbrw1taz000v86pa28nfw
   run_start_time_utc: '2025-07-30T14:30:47.554759+00:00'
+  dep_rate_refellips: 0.15079388788417195
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3249,6 +3724,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a5v53txvf3000kdnrwmd2f0
   run_start_time_utc: '2025-07-30T14:40:10.240096+00:00'
+  dep_rate_refellips: 0.1688870674013192
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3282,6 +3762,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a67ee9dyp90004nqwvh4n0r
   run_start_time_utc: '2025-07-30T14:53:16.893515+00:00'
+  dep_rate_refellips: 0.09134450993574704
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3315,6 +3800,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a6h17a5svn000erv7nbh184
   run_start_time_utc: '2025-07-30T15:03:30.457332+00:00'
+  dep_rate_refellips: 0.14713823448277433
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3348,6 +3838,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a6wfdfdyn5000raj6xqnmvw
   run_start_time_utc: '2025-07-30T15:15:42.842732+00:00'
+  dep_rate_refellips: 0.12513949700940258
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0
@@ -3381,6 +3876,11 @@ runs:
   campaign_id: 0t49fgtahnrvv000294qhkf8jm
 - run_id: 0t4a73rydxvn3000chj68d7rmr
   run_start_time_utc: '2025-07-30T15:23:29.902211+00:00'
+  dep_rate_refellips: 0.14449446656861104
+  refellips_n633: 2.4158342090585117
+  refellips_cauchy_B: 0.047490191555989325
+  refellips_cauchy_C: 0.0019423524379902906
+  refellips_aoi_offset_deg: 0.0
   ALD_prep_time: 2000
   ALD_purge_flow_rate: 5
   ALD_purge_plasma_flow_rate: 0

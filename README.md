@@ -18,11 +18,13 @@ Raw_Data_Analysis/
 │   └── gpmodel_constant_PriorMean.py  # Constant prior mean GP (used in paper)
 ├── campaigns/
 │   ├── AL_4D/                       # 4D active learning campaign (paper Fig. 2)
-│   │   ├── AL_4D_campaign_overview.yaml          # Full per-run metadata
+│   │   ├── AL_4D_campaign_overview.yaml          # Full per-run metadata (the runs used in the analysis)
+│   │   ├── <campaign_id>_runs.csv                # Runs of one ALDBot run batch
+│   │   ├── <campaign_id>_optimizer.csv           # GP optimizer recommendations of one ALDBot run batch
 │   │   ├── combined_runs_df.csv                  # All runs with parameters and growth rates
 │   │   ├── combined_optimizer_df.csv             # GP optimizer recommendations per step
-│   │   ├── AL_4D_campaign_growth_and_rmse_summary_fixedCauchy.csv  # Per-run growth rate summaries
 │   │   ├── RMSE.json                             # RMSE vs. experiment count (100 trials)
+│   │   ├── merged_df.pkl                         # Cached GP hyperparameters after every experiment
 │   │   └── exp_info_gain.csv                     # Cumulative information gain per step
 │   ├── Random_4D/                   # 4D random sampling campaign (paper Fig. 2 baseline)
 │   │   └── ...                      # Same structure as AL_4D
@@ -32,9 +34,15 @@ Raw_Data_Analysis/
 │       └── ...
 ├── Sweeps/
 │   ├── precursor_dose_time_sweep.json   # Validation sweep: p₄ (Fig. 3b)
-│   ├── process_pressure_sweep.json      # Validation sweep: p₂ (Fig. 3c)
-│   └── plasma_purge_time_sweep.json     # Validation sweep: p₁₂ (Fig. 3d)
+│   ├── plasma_purge_time_sweep.json     # Validation sweep: p₁₂ (Fig. 3c)
+│   ├── process_pressure_sweep.json      # Validation sweep: p₂ (Fig. 3d)
+│   ├── Ar_process_flow_rate_sweep.json  # Validation sweep: p₃ (Fig. 3e)
+│   └── ALD_purge_time_sweep.json        # Validation sweep: p₆ (Fig. 3f)
+├── Repeatability/
+│   └── repeatability_runs.json          # 96 depositions with identical parameters (GP noise level)
 ├── ellipsometry_data/               # Raw FilmSense ellipsometry export of every run, named <run_id>.txt
+├── thickness_refellips/             # TiO₂ thickness vs. time from the refellips fit, named <run_id>.csv
+├── refellips-fit/                   # Code and inputs of the refellips fit that gives dep_rate_refellips
 ├── RMSE_heldout_sets_4d.json        # Pooled held-out test sets for 4D RMSE comparison
 ├── RMSE_heldout_sets_12d.json       # Pooled held-out test sets for 12D RMSE comparison
 └── pyproject.toml                   # Python dependencies
@@ -63,12 +71,9 @@ pip install uv
 
 # Install all dependencies
 uv sync
-
-# Alternatively, install with pip
-pip install -e .
 ```
 
-Core dependencies: `gpcam`, `scikit-learn`, `numpy`, `pandas`, `matplotlib`, `plotly`, `shap`, `umap-learn`, `pyyaml`.
+Alternatively, install the dependencies listed in `pyproject.toml` with pip. Core dependencies: `gpcam`, `scikit-learn`, `scipy`, `numpy`, `pandas`, `matplotlib`, `plotly`, `shap`, `pyyaml`.
 
 ## Usage
 
@@ -81,7 +86,7 @@ Open `analyze_full_campaign.ipynb` in Jupyter and run the cells sequentially. Th
 5. Generates GP posterior predictions, uncertainty maps, and SHAP feature importance analysis
 6. Writes processed results to the campaign's subfolder under `campaigns/`
 
-To switch between campaigns (e.g., 4D vs. 12D), set `campaign_num` at the top of the notebook.
+To switch between campaigns (e.g., 4D vs. 12D), set the index in `campaign_folder = campaign_folders[...]` at the top of the notebook.
 
 ## Data format
 
@@ -89,50 +94,79 @@ To switch between campaigns (e.g., 4D vs. 12D), set `campaign_num` at the top of
 
 Each campaign folder contains a YAML file with the full campaign metadata and one entry per experiment. Key fields per run:
 
-| Field | Description |
-|---|---|
-| `run_id` | Unique experiment identifier |
-| `precursor_dose_time` | TDMAT dose duration (ms) |
-| `plasma_prep_time` | O₂ plasma preparation time (ms) |
-| `plasma_duration` | Plasma exposure time (ms) |
-| `plasma_purge_time` | Post-plasma purge time (ms) |
-| `H2_plasma_flow_rate` | Gas flow through plasma source (sccm) - In this study, O₂ was used instead of H₂ |
-| `ALD_purge_time` | Post-precursor purge time (ms) |
-| `process_pressure` | Chamber pressure during precursor half-cycle (mTorr) |
-| `plasma_pressure` | Chamber pressure during plasma half-cycle (mTorr) |
-| `RF_power_setpoint` | RF source power (W) |
-| `Ar_process_flow_rate` | Ar flow through plasma source (sccm) |
-| `ALD_purge_flow_rate` | Ar flow through precursor line (sccm) |
-| `precursor_purge_time` | Precursor line purge duration (ms) |
-| `dep_rate_mean` | Growth rate — mean over cycles 10–25 (Å/cycle) |
-| `dep_rate_deviation` | Growth rate standard deviation (Å/cycle) |
-| `dep_rate_fit` | Growth rate from linear thickness fit (Å/cycle) |
-| `Initial_thickness` | Cumulative film thickness at experiment start (Å) |
-| `Number_of_ALD_cycles` | ALD cycles per experiment (fixed at 25) |
-| `campaign_id` | ID of the ALDBot run batch this experiment belongs to |
-| `run_start_time_utc` | Start time of the experiment (UTC), decoded from `run_id` |
+| Field | Description | Range in the 12D campaigns |
+|---|---|---|
+| `run_id` | Unique experiment identifier | |
+| `precursor_dose_time` | TDMAT dose duration (ms) | 100–5000 |
+| `ALD_purge_time` | Post-precursor purge time (ms) | 5–5000 |
+| `plasma_prep_time` | O₂ plasma preparation time (ms) | 10–5000 |
+| `plasma_duration` | Plasma exposure time (ms) | 100–5000 |
+| `plasma_purge_time` | Post-plasma purge time (ms) | 10–10000 |
+| `ALD_prep_time` | Precursor preparation time (ms) | 100–4000 |
+| `process_pressure` | Chamber pressure during precursor half-cycle (mTorr) | 5–300 |
+| `plasma_pressure` | Chamber pressure during plasma half-cycle (mTorr) | 25–300 |
+| `RF_power_setpoint` | RF source power (W) | 25–300 |
+| `H2_plasma_flow_rate` | Gas flow through plasma source (sccm) - In this study, O₂ was used instead of H₂ | 25–100 |
+| `Ar_process_flow_rate` | Ar flow through plasma source (sccm) | 25–90 |
+| `ALD_purge_flow_rate` | Ar flow through precursor line (sccm) | 1–20 |
+| `precursor_purge_time` | Precursor line purge duration (ms); not varied independently, always equal to `ALD_purge_time` | |
+| `dep_rate_mean` | Growth rate computed by ALDBot during the campaign from the FilmSense thickness — mean over cycles 10–25 (nm/cycle) | |
+| `dep_rate_deviation` | Standard deviation of the ALDBot growth rate (nm/cycle) | |
+| `dep_rate_fit` | ALDBot growth rate from a linear thickness fit (nm/cycle) | |
+| `dep_rate_refellips` | Growth rate from the refellips fit of the ellipsometry data (nm/cycle); used in the analysis (see below) | |
+| `refellips_n633`, `refellips_cauchy_B`, `refellips_cauchy_C` | TiO₂ Cauchy dispersion used in the refellips fit: refractive index at 633 nm and Cauchy B (µm²), C (µm⁴) | |
+| `refellips_aoi_offset_deg` | Angle-of-incidence offset used in the refellips fit (deg, relative to 71.022°) | |
+| `Initial_thickness` | Cumulative film thickness at experiment start (nm) | |
+| `Number_of_ALD_cycles` | ALD cycles per experiment (fixed at 25) | |
+| `campaign_id` | ID of the ALDBot run batch this experiment belongs to | |
+| `run_start_time_utc` | Start time of the experiment (UTC), decoded from `run_id` | |
 
-The first 9 of 25 cycles are discarded to remove inter-experiment effects; growth rate is averaged over the remaining 16 cycles.
+The 4D campaigns vary `plasma_prep_time` (10–4000 ms), `precursor_dose_time` (100–6000 ms), `plasma_purge_time` (10–6000 ms) and `ALD_purge_time` (10–6000 ms); all other parameters are fixed at the values in the `params` section of the YAML file.
+
+The `dep_rate_*` columns are the values ALDBot computed during the campaigns from the thickness reported by the FilmSense software, discarding the first 9 of 25 cycles to remove inter-experiment effects. The analysis uses `dep_rate_refellips`, the slope of the refellips thickness vs. cycle number over cycles 11–25 (see below). Experiments that were aborted before completion (13 in `AL_12D` and 4 in `Random_12D`, two of them shared initialization runs) are recorded with a growth per cycle of 0, as in ALDBot.
 
 ### Validation sweeps (`Sweeps/`)
 
-The three JSON files in `Sweeps/` contain the independent parameter sweep experiments used to validate the GP model predictions (Fig. 3b–d). Each file corresponds to a single-parameter sweep where all other parameters are held fixed:
+The JSON files in `Sweeps/` contain the independent parameter sweep experiments used to validate the GP model predictions (Fig. 3b–f). Each file corresponds to a single-parameter sweep where all other parameters are held fixed:
 
-| File | Parameter swept |
-|---|---|
-| `precursor_dose_time_sweep.json` | p₄ — precursor dose time |
-| `process_pressure_sweep.json` | p₂ — process pressure |
-| `plasma_purge_time_sweep.json` | p₁₂ — plasma purge time |
+| File | Parameter swept | Figure |
+|---|---|---|
+| `precursor_dose_time_sweep.json` | p₄ — precursor dose time | Fig. 3b |
+| `plasma_purge_time_sweep.json` | p₁₂ — plasma purge time | Fig. 3c |
+| `process_pressure_sweep.json` | p₂ — process pressure | Fig. 3d |
+| `Ar_process_flow_rate_sweep.json` | p₃ — Ar process flow rate | Fig. 3e |
+| `ALD_purge_time_sweep.json` | p₆ — precursor purge time | Fig. 3f |
 
 These sweep experiments were conducted independently and were not included in the GP model's training data.
 
+### Repeatability (`Repeatability/`)
+
+`repeatability_runs.json` contains 96 consecutive depositions with identical process parameters on one wafer, in the same format as the sweep files. The standard deviation of their growth per cycle (`dep_rate_refellips`) is the run-to-run repeatability used as the GP noise level. These experiments were not included in the GP model's training data.
+
+### Growth per cycle from the refellips fit (`dep_rate_refellips`, `refellips-fit/`)
+
+The growth per cycle used throughout the analysis is obtained by fitting the raw ellipsometry data in `ellipsometry_data/` with [refellips](https://github.com/refnx/refellips), using one consistent optical model for all runs: air | TiO₂ (Cauchy) | SiO₂ (2.8 nm) | Si, with the seven visible/near-infrared channels (the UV channel is not used), the instrument angle of incidence of 71.022° (plus a per-wafer offset of at most ±0.3° where it improves the fit), and the LED bandwidths from the FilmSense file header. The TiO₂ optical constants are shared by all runs grown on the same wafer stack; the thickness is fitted at every data point. The growth per cycle is the slope of thickness vs. cycle number from cycle 11 to cycle 25 (the same definition as `dep_rate_fit` in ALDBot).
+
+The result is stored as `dep_rate_refellips`, together with the optical constants used for each experiment (`refellips_n633`, `refellips_cauchy_B`, `refellips_cauchy_C`, `refellips_aoi_offset_deg`), in the campaign overview YAML files, the run tables (`*_runs.csv`, `combined_runs_df.csv`) and the sweep and repeatability JSON files. Experiments grown on the same wafer share the same optical constants. The fitted TiO₂ thickness of every experiment is stored in `thickness_refellips/<run_id>.csv` (`time_s`: time on the axis of the ellipsometry file; `thickness_nm`; `rmse_ncs`: RMS residual of the fitted N, C, S). The thickness reported by the FilmSense software is the `Thick(nm).2` column of the raw files.
+
+| File | Content |
+|---|---|
+| `refellips-fit/cycle_end_times.csv` | End time of every ALD cycle on the time axis of the ellipsometry file (from the ALDBot run logs) |
+| `refellips-fit/optics.py` | Optical model |
+| `refellips-fit/runs.py` | Reads the experiments and their `refellips_*` columns from the data files |
+| `refellips-fit/fit_stack_constants.py` | Step 1: identifies the wafer stacks and fits the optical constants of each stack |
+| `refellips-fit/fit_thickness.py` | Step 2: thickness at every data point of an experiment, using its `refellips_*` constants (writes `thickness_refellips/`) |
+| `refellips-fit/compute_gpc.py` | Step 3: growth per cycle from the thickness at the end of each cycle (compared with `dep_rate_refellips`) |
+
+The fit requires `refellips` (0.0.6) and `refnx` (0.1.68) in addition to the analysis dependencies (`uv sync --extra refellips` or `pip install refellips==0.0.6 refnx==0.1.68`).
+
+The GP models use a fixed noise level of 0.011 nm/cycle, the standard deviation of the growth per cycle of the 96 identical depositions in `Repeatability/`.
+
 ## GP model
 
-Two model classes are provided, both inheriting from `GPModelBase` (`models/gpmodel_base.py`):
+The model class **`GPModelConstMean`** (`models/gpmodel_constant_PriorMean.py`) inherits from `GPModelBase` (`models/gpmodel_base.py`) and uses a constant prior mean $\mu(\mathbf{x}) = c_1$ with $c_1$ estimated from data. This is the model used throughout the paper.
 
-- **`GPModelConstMean`** (`gpmodel_constant_PriorMean.py`) — Uses a constant prior mean $\mu(\mathbf{x}) = c_1$ with $c_1$ estimated from data. This is the model used throughout the paper.
-
-Both models use an ARD Matérn-3/2 kernel with independent length scales per parameter dimension, fit by maximizing the log marginal likelihood via `gpCAM`.
+The model uses an ARD Matérn-3/2 kernel with independent length scales per parameter dimension, fit by maximizing the log marginal likelihood via `gpCAM`.
 
 ## Citation
 
