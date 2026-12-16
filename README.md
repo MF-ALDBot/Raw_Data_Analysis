@@ -6,6 +6,8 @@ Data analysis code and experimental datasets accompanying:
 > M.B. Alghalayini\*, T. Kodalle\*, A. Gashi, A. Razumtcev, M. Surendran, S. Aloni, A.M. Schwartzberg, E.S. Barnard  
 > *Digital Discovery*, 2026 (DOI: TBD)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25297261.svg)](https://doi.org/10.5281/zenodo.25297261)
+
 This repository contains the Gaussian process (GP) modeling pipeline used to process PE-ALD experimental campaign data. It loads the ellipsometry-derived growth rate of [ALDBot](https://github.com/MF-ALDBot/ALDBot) experiments, fits GP models, computes predictive accuracy (RMSE) and information gain metrics, and generates the synthesis-property relationship analysis (including SHAP feature importance) reported in the paper.
 
 ## Repository structure
@@ -171,6 +173,8 @@ The model uses an ARD Matérn-3/2 kernel with independent length scales per para
 ## Citation
 
 If you use this code or data, please cite:
+
+The repository itself is archived on Zenodo: v1.0.0 is [10.5281/zenodo.25297262](https://doi.org/10.5281/zenodo.25297262); [10.5281/zenodo.25297261](https://doi.org/10.5281/zenodo.25297261) always resolves to the latest version.
 
 ```
 @article{alghalayini2026aldbot,
