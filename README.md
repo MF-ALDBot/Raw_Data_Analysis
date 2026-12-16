@@ -175,7 +175,7 @@ The model uses an ARD Matérn-3/2 kernel with independent length scales per para
 
 If you use this code or data, please cite:
 
-The repository itself is archived on Zenodo: v1.0.0 is [10.5281/zenodo.25297262](https://doi.org/10.5281/zenodo.25297262); [10.5281/zenodo.25297261](https://doi.org/10.5281/zenodo.25297261) always resolves to the latest version.
+The repository itself is archived on Zenodo: v1.0.1 is [10.5281/zenodo.25303978](https://doi.org/10.5281/zenodo.25303978); [10.5281/zenodo.25297261](https://doi.org/10.5281/zenodo.25297261) always resolves to the latest version.
 
 ```
 @article{alghalayini2026aldbot,
