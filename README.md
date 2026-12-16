@@ -26,6 +26,7 @@ Raw_Data_Analysis/
 │   │   ├── combined_runs_df.csv                  # All runs with parameters and growth rates
 │   │   ├── combined_optimizer_df.csv             # GP optimizer recommendations per step
 │   │   ├── RMSE.json                             # RMSE vs. experiment count (100 trials)
+│   │   ├── RMSE_baselines.json                   # Same for the baseline models (mean predictor, linear regression, random forest)
 │   │   ├── merged_df.pkl                         # Cached GP hyperparameters after every experiment
 │   │   └── exp_info_gain.csv                     # Cumulative information gain per step
 │   ├── Random_4D/                   # 4D random sampling campaign (paper Fig. 2 baseline)
