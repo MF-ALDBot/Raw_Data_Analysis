@@ -1,7 +1,7 @@
-"""Step 3: growth per cycle of every run from the fitted thickness traces (thickness_refellips/).
+"""Step 3: growth rate of every run from the fitted thickness traces (thickness_refellips/).
 
 The thickness is sampled at the end of every ALD cycle (cycle_end_times.csv: cycle end times on the time axis of the
-ellipsometry file, from the ALDBot run logs) and the growth per cycle is the slope of a linear fit of thickness vs
+ellipsometry file, from the ALDBot run logs) and the growth rate is the slope of a linear fit of thickness vs
 cycle number from cycle 11 to the last cycle - the same definition ALDBot uses for dep_rate_fit
 (ald_data_processing.py), including its rule that a run without any per-cycle growth > 0.001 nm counts as 0.
 Runs aborted before enough cycles have no entry in cycle_end_times.csv and get 0.
