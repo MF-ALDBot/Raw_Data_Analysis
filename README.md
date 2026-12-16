@@ -6,7 +6,7 @@ Data analysis code and experimental datasets accompanying:
 > M.B. Alghalayini\*, T. Kodalle\*, A. Gashi, A. Razumtcev, M. Surendran, S. Aloni, A.M. Schwartzberg, E.S. Barnard  
 > *Digital Discovery*, 2026 (DOI: TBD)
 
-This repository contains the Gaussian process (GP) modeling pipeline used to process PE-ALD experimental campaign data. It loads raw ellipsometry-derived growth rate measurements from [ALDBot](https://github.com/MF-ALDBot/ALDBot) experiments, fits GP models, computes predictive accuracy (RMSE) and information gain metrics, and generates the synthesis-property relationship analysis (including SHAP feature importance) reported in the paper.
+This repository contains the Gaussian process (GP) modeling pipeline used to process PE-ALD experimental campaign data. It loads the ellipsometry-derived growth per cycle (GPC) of [ALDBot](https://github.com/MF-ALDBot/ALDBot) experiments, fits GP models, computes predictive accuracy (RMSE) and information gain metrics, and generates the synthesis-property relationship analysis (including SHAP feature importance) reported in the paper.
 
 ## Repository structure
 
@@ -21,7 +21,7 @@ Raw_Data_Analysis/
 │   │   ├── AL_4D_campaign_overview.yaml          # Full per-run metadata (the runs used in the analysis)
 │   │   ├── <campaign_id>_runs.csv                # Runs of one ALDBot run batch
 │   │   ├── <campaign_id>_optimizer.csv           # GP optimizer recommendations of one ALDBot run batch
-│   │   ├── combined_runs_df.csv                  # All runs with parameters and growth rates
+│   │   ├── combined_runs_df.csv                  # All runs with parameters and GPC
 │   │   ├── combined_optimizer_df.csv             # GP optimizer recommendations per step
 │   │   ├── RMSE.json                             # RMSE vs. experiment count (100 trials)
 │   │   ├── merged_df.pkl                         # Cached GP hyperparameters after every experiment
@@ -92,7 +92,7 @@ To switch between campaigns (e.g., 4D vs. 12D), set the index in `campaign_folde
 
 ### Campaign overview YAML (`campaigns/<name>/<name>_campaign_overview.yaml`)
 
-Each campaign folder contains a YAML file with the full campaign metadata and one entry per experiment. Key fields per run:
+Each campaign folder contains a YAML file with the full campaign metadata and one entry per experiment. The same fields appear as columns in the `*_runs.csv` and `combined_runs_df.csv` tables. The column names carry no units; the units of every field are given in the table below (times in ms, pressures in mTorr, flows in sccm, RF power in W, thicknesses in nm, GPC in nm/cycle). The growth per cycle is stored in the `dep_rate_*` columns, which keep the field names used internally by ALDBot. Key fields per run:
 
 | Field | Description | Range in the 12D campaigns |
 |---|---|---|
@@ -110,10 +110,10 @@ Each campaign folder contains a YAML file with the full campaign metadata and on
 | `Ar_process_flow_rate` | Ar flow through plasma source (sccm) | 25–90 |
 | `ALD_purge_flow_rate` | Ar flow through precursor line (sccm) | 1–20 |
 | `precursor_purge_time` | Precursor line purge duration (ms); not varied independently, always equal to `ALD_purge_time` | |
-| `dep_rate_mean` | Growth rate computed by ALDBot during the campaign from the FilmSense thickness — mean over cycles 10–25 (nm/cycle) | |
-| `dep_rate_deviation` | Standard deviation of the ALDBot growth rate (nm/cycle) | |
-| `dep_rate_fit` | ALDBot growth rate from a linear thickness fit (nm/cycle) | |
-| `dep_rate_refellips` | Growth rate from the refellips fit of the ellipsometry data (nm/cycle); used in the analysis (see below) | |
+| `dep_rate_mean` | GPC computed by ALDBot during the campaign from the FilmSense thickness — mean over cycles 10–25 (nm/cycle) | |
+| `dep_rate_deviation` | Standard deviation of the ALDBot GPC (nm/cycle) | |
+| `dep_rate_fit` | ALDBot GPC from a linear thickness fit (nm/cycle) | |
+| `dep_rate_refellips` | GPC from the refellips fit of the ellipsometry data (nm/cycle); used in the analysis (see below) | |
 | `refellips_n633`, `refellips_cauchy_B`, `refellips_cauchy_C` | TiO₂ Cauchy dispersion used in the refellips fit: refractive index at 633 nm and Cauchy B (µm²), C (µm⁴) | |
 | `refellips_aoi_offset_deg` | Angle-of-incidence offset used in the refellips fit (deg, relative to 71.022°) | |
 | `Initial_thickness` | Cumulative film thickness at experiment start (nm) | |
@@ -147,7 +147,7 @@ These sweep experiments were conducted independently and were not included in th
 
 The growth per cycle used throughout the analysis is obtained by fitting the raw ellipsometry data in `ellipsometry_data/` with [refellips](https://github.com/refnx/refellips), using one consistent optical model for all runs: air | TiO₂ (Cauchy) | SiO₂ (2.8 nm) | Si, with the seven visible/near-infrared channels (the UV channel is not used), the instrument angle of incidence of 71.022° (plus a per-wafer offset of at most ±0.3° where it improves the fit), and the LED bandwidths from the FilmSense file header. The TiO₂ optical constants are shared by all runs grown on the same wafer stack; the thickness is fitted at every data point. The growth per cycle is the slope of thickness vs. cycle number from cycle 11 to cycle 25 (the same definition as `dep_rate_fit` in ALDBot).
 
-The result is stored as `dep_rate_refellips`, together with the optical constants used for each experiment (`refellips_n633`, `refellips_cauchy_B`, `refellips_cauchy_C`, `refellips_aoi_offset_deg`), in the campaign overview YAML files, the run tables (`*_runs.csv`, `combined_runs_df.csv`) and the sweep and repeatability JSON files. Experiments grown on the same wafer share the same optical constants. The fitted TiO₂ thickness of every experiment is stored in `thickness_refellips/<run_id>.csv` (`time_s`: time on the axis of the ellipsometry file; `thickness_nm`; `rmse_ncs`: RMS residual of the fitted N, C, S). The thickness reported by the FilmSense software is the `Thick(nm).2` column of the raw files.
+The result is stored as `dep_rate_refellips`, together with the optical constants used for each experiment (`refellips_n633`, `refellips_cauchy_B`, `refellips_cauchy_C`, `refellips_aoi_offset_deg`), in the campaign overview YAML files, the run tables (`*_runs.csv`, `combined_runs_df.csv`) and the sweep and repeatability JSON files. Experiments grown on the same wafer share the same optical constants. The fitted TiO₂ thickness of every experiment is stored in `thickness_refellips/<run_id>.csv` (`time_s`: time on the axis of the ellipsometry file (s); `thickness_nm`: fitted TiO₂ thickness (nm); `rmse_ncs`: RMS residual of the fitted N, C, S). The thickness reported by the FilmSense software is the `Thick(nm).2` column of the raw files.
 
 | File | Content |
 |---|---|
